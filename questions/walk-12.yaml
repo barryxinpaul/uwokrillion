@@ -1,0 +1,81 @@
+# Walk 12
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject that’s one word ending in “-ology”.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Biology
+        - Psychology
+      common:
+        - Sociology
+        - Kinesiology
+      some:
+        - Anthropology
+        - Physiology
+      few:
+        - Pharmacology
+        - Epidemiology
+        - Pathology
+      hardly:
+        - Thanatology
+
+  - ask: Name a place where a Mustangs team plays home games or trains.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Western Alumni Stadium | TD Stadium | Alumni Stadium
+      common:
+        - Thompson Arena | Thompson Recreation & Athletic Centre
+        - Alumni Hall
+      some:
+        - Western Student Recreation Centre | The Rec | Rec Centre | WSRC
+        - Labatt Park
+      few:
+        - Mustangs Field
+      hardly:
+        - Alumni Field
+        - Stronach Park
+        - Doug Wells Rowing Centre | Fanshawe Lake
+
+  - ask: Name an Ontario MPP or minister with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      common:
+        - Deb Matthews
+        - Chris Bentley
+      some:
+        - Rod Phillips
+        - Peggy Sattler
+        - Tim Hudak
+      few:
+        - Elizabeth Witmer
+        - Laurel Broten
+        - Steve Peters
+        - Janet Ecker
+      hardly:
+        - John Wilkinson
+
+  - ask: Name a Western course subject that starts with H.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Health Sciences | Health Sci
+        - History
+      some:
+        - History of Science
+      few:
+        - Hebrew
+        - Hindi
+        - Human Ecology
+        - Human Rights Studies | Human Rights
+        - Humanities

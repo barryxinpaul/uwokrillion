@@ -1,0 +1,101 @@
+# Walk 4
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name one of Western’s faculties or schools.
+    source: https://en.wikipedia.org/wiki/University_of_Western_Ontario
+    checked: 2026-12-24
+    ignore: [faculty, of, school]
+    answers:
+      everyone:
+        - Ivey Business School | Ivey | Ivey School of Business | Business
+      common:
+        - Faculty of Engineering | Western Engineering
+        - Faculty of Science
+        - Faculty of Social Science | Social Sciences | Soc Sci
+        - Faculty of Health Sciences | Health Science
+      some:
+        - Schulich School of Medicine & Dentistry | Schulich | Medicine | Dentistry
+        - Faculty of Law | Western Law
+        - Faculty of Arts & Humanities | Arts
+      few:
+        - Faculty of Information & Media Studies | FIMS
+        - Faculty of Education
+      hardly:
+        - Don Wright Faculty of Music | Music
+
+  - ask: Name a place to buy food or drink in the UCC.
+    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      everyone:
+        - Tim Hortons | Tims | Timmies | Tim Horton's
+        - Starbucks
+      common:
+        - The Spoke
+        - Subway
+        - Manchu Wok
+      some:
+        - The Wave
+        - Bento Sushi
+        - Paramount
+      few:
+        - Jugo Juice
+        - Angry Goose
+      hardly:
+        - Build Your Bowl
+        - The Cove
+
+  - ask: Name a writer or cartoonist with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Alice Munro
+      common:
+        - Michael Ondaatje
+      some:
+        - Bryan Lee O'Malley
+        - David Shore
+      few:
+        - Tomson Highway
+        - Joan Barfoot
+        - Emily Austin
+        - Penn Kemp
+      hardly:
+        - Shirley Barrie
+        - Clare Bice
+        - André Narbonne
+        - Paul Vermeersch
+        - Uche Eze
+        - Deepak Sethi
+        - Howard Lindzon
+        - Sam Maggs
+
+  - ask: Name a London Transit route that leaves from campus.
+    hint: Numbers only.
+    source: https://www.londontransit.ca/plan-a-trip/fanshawe-western-students
+    checked: 2026-12-24
+    ignore: [route, bus]
+    answers:
+      everyone:
+        - '2'
+        - '6'
+      common:
+        - '102'
+        - '106'
+        - '13'
+      some:
+        - '9'
+        - '34'
+        - '27'
+      few:
+        - '90'
+        - '93'
+        - '94'
+      hardly:
+        - '127'

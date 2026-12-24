@@ -1,0 +1,97 @@
+# Walk 13
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a department or unit in Arts & Humanities.
+    source: https://www.uwo.ca/arts/about/departments.html
+    checked: 2026-12-24
+    ignore: [department, of]
+    answers:
+      everyone:
+        - English & Writing Studies | English | Writing Studies | Writing
+      common:
+        - Philosophy
+        - French Studies | French
+      some:
+        - Visual Arts
+        - SASAH | School for Advanced Studies in the Arts & Humanities | School of Advanced Studies in Arts & Humanities
+      few:
+        - Classical Studies | Classics
+        - Languages, Cultures, and Linguistics | Languages and Cultures | Linguistics
+      hardly:
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
+        - Centre for the Study of Theory and Criticism | Theory and Criticism
+
+  - ask: Name a Western course subject that starts with A.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Actuarial Science
+      common:
+        - Anatomy and Cell Biology | Anatomy
+        - Anthropology
+        - Applied Mathematics | Applied Math
+        - Art History
+        - Astronomy
+      some:
+        - American Sign Language | ASL
+        - American Studies
+        - Arabic
+        - Artificial Intelligence Systems Engineering
+        - Arts and Humanities
+      few:
+        - Analytics and Decision Sciences
+        - Animal Ethics and Sustainability Leadership | Animal Ethics
+
+  - ask: Name a year Western played in the Vanier Cup, win or lose.
+    hint: It’s the national football championship.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+    checked: 2026-12-24
+    answers:
+      common:
+        - '2021 | 21'
+        - '2017 | 17'
+        - '2018 | 18'
+      some:
+        - '2008 | 08'
+        - '1994 | 94'
+        - '1989 | 89'
+      few:
+        - '1995 | 95'
+        - '1977 | 77'
+        - '1976 | 76'
+        - '1974 | 74'
+        - '1971 | 71'
+      hardly:
+        - '1979 | 79'
+        - '1982 | 82'
+        - '1985 | 85'
+        - '1986 | 86'
+
+  - ask: Name a campus building that starts with W.
+    hint: Go by the start of its full official name.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [building]
+    answers:
+      everyone:
+        - Western Student Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
+      common:
+        - Western Alumni Stadium | Alumni Stadium
+      some:
+        - Western Student Services Building | Student Services | WSSB
+        - Western Interdisciplinary Research Building | WIRB
+      few:
+        - Wampum Learning Lodge
+        - Windermere Manor
+        - WindEEE | WindEEE Dome | Wind Engineering, Energy & Environment
+        - Westminster Hall
+      hardly:
+        - West Valley Building
+        - Western Tennis Club
+        - Western Continuing Studies
+        - West Electrical Sub-station
+        - Western Centre for Public Health & Family Medicine

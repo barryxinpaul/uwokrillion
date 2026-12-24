@@ -1,0 +1,90 @@
+# Walk 10
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western library, open now or long gone.
+    source: https://en.wikipedia.org/wiki/Western_Libraries
+    checked: 2026-12-24
+    ignore: [library]
+    answers:
+      everyone:
+        - D.B. Weldon Library | Weldon | DB Weldon
+      common:
+        - Allyn and Betty Taylor Library | Taylor
+      some:
+        - 'C.B. "Bud" Johnston Library | Johnston Library | Bud Johnston | Ivey Library | Business Library'
+        - John and Dotsa Bitove Family Law Library | Law Library | Bitove
+      few:
+        - Music Library
+        - Education Resource Centre | Education Library
+      hardly:
+        - Archives and Research Collections Centre | ARCC | Archives
+        - Lawson Memorial Library | Lawson
+        - Engineering Library
+        - Natural Sciences Library
+        - Sciences Library
+
+  - ask: Name a department in the Faculty of Science.
+    source: https://uwo.ca/sci/departments/index.html
+    checked: 2026-12-24
+    ignore: [department, of]
+    answers:
+      everyone:
+        - Biology | Bio
+        - Computer Science | CS | Comp Sci
+      common:
+        - Chemistry | Chem
+        - Mathematics | Math
+      some:
+        - Physics and Astronomy | Physics
+      few:
+        - Statistical and Actuarial Sciences | Statistics | Stats | Actuarial Science
+      hardly:
+        - Earth Sciences | Earth Science
+
+  - ask: Name a Western course subject that starts with P.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Philosophy
+        - Physics
+        - Political Science | Poli Sci
+        - Psychology | Psych
+      common:
+        - Pharmacology
+        - Physiology
+      some:
+        - Pathology
+        - Physiology and Pharmacology
+        - Public Health
+      few:
+        - Persian
+        - Politics, Philosophy, and Economics | PPE
+        - Portuguese
+
+  - ask: Name a pro football player with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      common:
+        - Andy Fantuz
+      some:
+        - Lirim Hajrullahu
+        - Tyrone Williams
+        - Vaughn Martin
+      few:
+        - Daryl Waud
+        - Don Getty | Donald Getty
+        - Jamie Taras
+        - Jeff Keeping
+      hardly:
+        - Shane Bergman
+        - Duane Forde
+        - Gino Fracas
+        - David Lee
+        - Zack Medeiros

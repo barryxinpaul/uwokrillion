@@ -1,0 +1,104 @@
+# Walk 6
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western residence that isn’t suite-style.
+    source: https://residence.uwo.ca/buildings/all
+    checked: 2026-12-24
+    ignore: [hall, residence]
+    answers:
+      everyone:
+        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland
+      common:
+        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd
+        - Delaware Hall | Del
+        - Ontario Hall
+      some:
+        - Perth Hall
+      few:
+        - Bayfield Hall
+        - Clare Hall
+      hardly:
+        - University Drive Residence
+
+  - ask: Name a department in the Faculty of Social Science.
+    source: https://ssc.uwo.ca/departments.html
+    checked: 2026-12-24
+    ignore: [department, of]
+    answers:
+      everyone:
+        - Psychology | Psych
+        - Economics | Econ
+      common:
+        - Political Science | Poli Sci | PoliSci
+        - DAN Management & Organizational Studies | DAN | MOS | BMOS | DAN Management
+      some:
+        - History
+        - Sociology
+      few:
+        - Geography and Environment | Geography
+        - Anthropology
+      hardly:
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
+
+  - ask: Name a journalist or broadcaster with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      common:
+        - Elliotte Friedman
+        - Morley Safer
+      some:
+        - Heather Hiscox
+        - Dan Shulman
+        - Kevin Newman
+        - Carol Off
+      few:
+        - Jennifer Hedger
+        - Scott Russell
+        - Christine Simpson
+        - Paul Wells
+        - Steve Simmons
+        - Avis Favaro
+        - Andrea Canning
+      hardly:
+        - Thalia Assuras
+        - Lisa Bowes
+        - Anthony Germain
+        - Kevin Quinn
+        - Greg Brady
+        - Wendy Metcalfe
+        - Rachel Sklar
+
+  - ask: Name an OUA team nickname that isn’t the Mustangs.
+    hint: The OUA is Ontario’s university sports league.
+    source: https://en.wikipedia.org/wiki/Ontario_University_Athletics
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Varsity Blues | Blues
+        - Gaels
+      common:
+        - Marauders
+        - Golden Hawks | Hawks
+        - Warriors
+      some:
+        - Gee-Gees | GeeGees
+        - Gryphons
+        - Badgers
+        - Ravens
+        - Lancers
+        - Lions | York Lions
+      few:
+        - Bold
+        - Thunderwolves
+        - Ridgebacks
+        - Excalibur
+      hardly:
+        - Lakers
+        - Voyageurs
+        - Thunderbirds
+        - Paladins

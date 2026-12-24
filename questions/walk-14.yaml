@@ -1,0 +1,81 @@
+# Walk 14
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject with six letters or fewer.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - French
+        - Music
+      common:
+        - Law
+        - German
+      some:
+        - Latin
+        - Dance
+        - Greek
+      few:
+        - Arabic
+        - Korean
+        - Hebrew
+      hardly:
+        - Hindi
+        - Speech
+
+  - ask: Name a Western course subject that starts with E.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Economics | Econ
+        - English
+      common:
+        - Earth Sciences | Earth Science
+        - Education
+        - Electrical and Computer Engineering | Electrical Engineering
+        - Engineering Science
+        - Environmental Science
+        - Epidemiology
+      some:
+        - Epidemiology and Biostatistics
+      few:
+        - East Asia Studies | East Asian Studies
+        - Engineering Leadership and Innovation
+
+  - ask: Name a Mustang who won the Hec Crighton Trophy.
+    hint: It goes to the best player in Canadian university football.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      common:
+        - Andy Fantuz
+      some:
+        - Chris Merchant
+        - Greg Marshall
+      few:
+        - Tim Tindale
+      hardly:
+        - Jamie Bone
+        - Blake Marshall
+
+  - ask: Name a food spot in Somerville House or Nat Sci.
+    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      common:
+        - Einstein's Café | Einsteins
+      some:
+        - Casa Burrito
+        - Kaiju Ramen | Kaiju
+      few:
+        - Bao Kitchen
+        - Lucy's Grab & Go | Lucy's
+      hardly:
+        - Green Leaf Café | Green Leaf
+        - Nucleus Grab & Go | Nucleus

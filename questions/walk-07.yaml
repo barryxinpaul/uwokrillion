@@ -1,0 +1,147 @@
+# Walk 7
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a service or business the USC lists on its site.
+    hint: The USC is the students’ council.
+    source: https://westernusc.ca/services
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - The Spoke
+        - Bus Pass
+      common:
+        - Health & Dental Plan | Health Plan | Dental Plan | PurpleCare
+        - Purple Store
+        - The Wave
+        - Book Store | Bookstore
+      some:
+        - Peer Support Centre
+        - Food Support Services | Food Bank
+        - PrideUSC | Pride
+        - Pharmacy
+        - Grocery Checkout
+      few:
+        - Income Tax Clinic | Tax Clinic
+        - Western Salon | Hair Salon
+        - UCC Dental | Dentist
+        - Campus Vision
+        - EnviroUSC | Enviro USC
+        - Mustang on Demand
+      hardly:
+        - Ethnocultural Support Services
+        - Early Outreach Leadership Conference | EOLC
+        - Public Arts
+        - Free the Dot
+        - Grants and Recognition
+        - USC InfoSource | InfoSource
+        - Sexual Wellness Committee
+        - Gender Equity Network
+        - Western Chiropractic | Chiropractor
+        - Lifetouch Photography | Lifetouch | Grad Photos
+
+  - ask: Name a Western course subject that starts with C.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Calculus | Calc
+        - Chemistry | Chem
+        - Computer Science | Comp Sci | CS
+      common:
+        - Chemical and Biochemical Engineering | Chemical Engineering
+        - Civil and Environmental Engineering | Civil Engineering
+      some:
+        - Chinese
+        - Classical Studies | Classics
+      few:
+        - Canadian Studies
+        - Childhood and Youth Studies
+        - Communication Sciences and Disorders
+        - Comparative Literature and Culture
+        - Creative Arts
+
+  - ask: Name a musician or singer with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      common:
+        - Garth Hudson
+      some:
+        - Basia Bulat
+        - Stephan Moccio
+        - Jonita Gandhi
+      few:
+        - Duncan Coutts
+        - Mike Turner
+        - Eric Ethridge
+        - Don Wright
+      hardly:
+        - Todd Clark
+        - Adrianne Pieczonka
+        - Michael Schade
+
+  - ask: Name the short code for a campus building.
+    hint: Think of what your timetable says instead of the full name.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - UCC
+      common:
+        - UC
+        - SSC
+        - NSC
+      some:
+        - WL
+        - TC
+        - MC
+        - AHB
+        - WSRC
+        - IVEY
+      few:
+        - TEB
+        - SEB
+        - HSB
+        - FNB
+        - NCB
+        - WSSB
+        - PAB
+        - ACEB
+        - TH
+        - SH
+        - LB
+        - TL
+        - AH
+        - UH
+      hardly:
+        - STVH
+        - TRAC
+        - VAC
+        - WSC
+        - IGAB
+        - SEI
+        - CMLP
+        - EC
+        - KB
+        - CB
+        - MSB
+        - DSB
+        - CSB
+        - MB
+        - MG
+        - CHB
+        - B&GS
+        - BGG
+        - WIRB
+        - WLL
+        - RRI
+        - SSB
+        - FEB
+        - WVB
+        - COL
+        - BIO

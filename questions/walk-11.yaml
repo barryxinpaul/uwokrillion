@@ -1,0 +1,96 @@
+# Walk 11
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a suite-style residence at Western.
+    source: https://residence.uwo.ca/buildings/all
+    checked: 2026-12-24
+    ignore: [hall, residence]
+    answers:
+      everyone:
+        - Essex Hall
+      common:
+        - Elgin Hall
+        - London Hall
+      few:
+        - Lambton Hall
+      hardly:
+        - Alumni House
+
+  - ask: Name another member of U15, Canada’s big research universities.
+    source: https://en.wikipedia.org/wiki/U15_Canada
+    checked: 2026-12-24
+    ignore: [university, of]
+    answers:
+      everyone:
+        - University of Toronto | U of T | UofT
+        - McGill University
+      common:
+        - University of British Columbia | UBC
+        - Queen's University | Queens
+        - McMaster University | Mac
+        - University of Waterloo
+      some:
+        - University of Alberta | U of A
+        - University of Calgary
+        - University of Ottawa | uOttawa
+      few:
+        - Dalhousie University | Dal
+        - University of Manitoba
+        - Université de Montréal | University of Montreal | UdeM
+      hardly:
+        - Université Laval | Laval
+        - University of Saskatchewan | USask
+
+  - ask: Name a doctor or scientist with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Frederick Banting
+      common:
+        - Roberta Bondar
+        - Margaret Chan
+      some:
+        - Adrian Owen
+        - Jennifer Gunter | Jen Gunter
+      few:
+        - Charles Drake | Charles George Drake
+        - Gabriel Leung
+        - J. Carson Mark | Carson Mark
+        - Donald Rix | Don Rix
+        - Mel Goodale | Melvyn Goodale
+      hardly:
+        - Robert Dynes | Robert C. Dynes
+        - Donald Bradley | Donald Charlton Bradley
+        - Robert Uffen
+        - Kelly Metcalfe
+        - Alexander Dewdney
+        - Robert Arntfield
+        - Sudi Devanesen
+        - Michael Stuart
+
+  - ask: Name a campus building that starts with M.
+    hint: Go by the start of its full official name.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [building, hall]
+    answers:
+      everyone:
+        - Middlesex College | MC
+      common:
+        - Medway Hall | Medway-Sydenham Hall
+        - Music Building
+      some:
+        - Medical Sciences Building | Med Sci
+      few:
+        - McIntosh Gallery
+      hardly:
+        - Mogenson Building
+        - Material Science Addition
+        - Molecular Biology Laboratory
+        - Mary Manor
+        - Mary J. Wright Child and Youth Development Clinic | Mary J. Wright

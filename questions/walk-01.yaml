@@ -1,0 +1,211 @@
+# Walk 1
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western residence.
+    source: https://residence.uwo.ca/buildings/all
+    checked: 2026-12-24
+    ignore: [hall, residence]
+    answers:
+      everyone:
+        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland
+      common:
+        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd
+        - Delaware Hall | Del
+        - Ontario Hall
+        - Perth Hall
+        - Essex Hall
+      some:
+        - Elgin Hall
+        - London Hall
+      few:
+        - Bayfield Hall
+        - Clare Hall
+        - Lambton Hall
+      hardly:
+        - Alumni House
+        - University Drive Residence
+
+  - ask: Name a subject you can take a course in at Western.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Biology | Bio
+        - Chemistry | Chem
+        - Computer Science | Comp Sci | CS
+        - Economics | Econ
+        - Mathematics | Math
+        - Psychology | Psych
+      common:
+        - Actuarial Science
+        - Business Administration | Business
+        - Calculus | Calc
+        - English
+        - French
+        - Health Sciences | Health Sci
+        - History
+        - Kinesiology | Kin
+        - Management and Organizational Studies | MOS | BMOS
+        - Medical Sciences | Med Sci
+        - Music
+        - Philosophy
+        - Physics
+        - Political Science | Poli Sci
+        - Sociology
+        - Spanish
+        - Statistical Sciences | Statistics | Stats
+      some:
+        - Anatomy and Cell Biology | Anatomy
+        - Anthropology
+        - Applied Mathematics | Applied Math
+        - Art History
+        - Astronomy
+        - Biochemistry | Biochem
+        - Chemical and Biochemical Engineering | Chemical Engineering
+        - Civil and Environmental Engineering | Civil Engineering
+        - Data Science
+        - Earth Sciences | Earth Science
+        - Education
+        - Electrical and Computer Engineering | Electrical Engineering
+        - Engineering Science
+        - Environmental Science
+        - Epidemiology
+        - Film Studies | Film
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
+        - Geography and Environment | Geography
+        - German
+        - Indigenous Studies
+        - International Relations | IR
+        - Italian
+        - Japanese
+        - Law
+        - Linguistics
+        - Mechanical and Materials Engineering | Mechanical Engineering
+        - Mechatronic Systems Engineering | Mechatronics
+        - Media and Communication Studies | Media Studies
+        - Medicine
+        - Microbiology and Immunology | Microbiology
+        - Neuroscience | Neuro
+        - Nursing
+        - Pharmacology
+        - Physiology
+        - Software Engineering
+        - Writing
+      few:
+        - American Sign Language | ASL
+        - American Studies
+        - Arabic
+        - Artificial Intelligence Systems Engineering
+        - Arts and Humanities
+        - Biomedical Engineering
+        - Biostatistics
+        - Chinese
+        - Classical Studies | Classics
+        - Dance
+        - Dentistry
+        - Disability Studies
+        - Epidemiology and Biostatistics
+        - Financial Modelling
+        - Foods and Nutrition | Nutrition
+        - Greek
+        - History of Science
+        - Integrated Science
+        - Korean
+        - Latin
+        - Medical Biophysics
+        - Pathology
+        - Physiology and Pharmacology
+        - Public Health
+        - Religious Studies
+        - Social Science
+        - Social Work
+        - Studio Art
+        - Theatre Studies | Theater Studies
+      hardly:
+        - Analytics and Decision Sciences
+        - Animal Ethics and Sustainability Leadership | Animal Ethics
+        - Black Studies
+        - Canadian Studies
+        - Childhood and Youth Studies
+        - Communication Sciences and Disorders
+        - Comparative Literature and Culture
+        - Creative Arts
+        - Digital Communication
+        - Digital Humanities
+        - East Asia Studies | East Asian Studies
+        - Engineering Leadership and Innovation
+        - Family Studies and Human Development | Family Studies
+        - Global Great Books
+        - Global Social Innovation
+        - Governance, Leadership and Ethics
+        - Hebrew
+        - Hindi
+        - Human Ecology
+        - Human Rights Studies | Human Rights
+        - Humanities
+        - Integrated Engineering
+        - Intercultural Communications
+        - Interdisciplinary Studies
+        - Islamic Studies
+        - Italian Studies
+        - Jewish Studies
+        - Leadership Studies
+        - Medical Bioinformatics
+        - Medieval Studies
+        - Museum and Curatorial Studies
+        - Numerical and Mathematical Methods
+        - One Health
+        - Persian
+        - Politics, Philosophy, and Economics | PPE
+        - Portuguese
+        - Rehabilitation Sciences | Rehab Sciences
+        - Russian
+        - Scholars Electives
+        - Social Justice and Peace Studies
+        - Speech
+        - Thanatology
+        - The New Liberal Arts
+        - Theological Studies
+        - Transitional Justice
+        - World Literatures and Cultures
+
+  - ask: Name an actor with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Simu Liu
+      common:
+        - Alan Thicke
+      some:
+        - Kelly Rowan
+      few:
+        - Al Waxman
+        - Steve Byers
+      hardly:
+        - Nancy Dolman
+        - Alexander Knox
+        - Juggan Kazim
+
+  - ask: Name a year Western won the Vanier Cup.
+    hint: It’s the national football championship.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+    checked: 2026-12-24
+    answers:
+      common:
+        - '2021 | 21'
+        - '2017 | 17'
+      some:
+        - '1989 | 89'
+        - '1994 | 94'
+      few:
+        - '1977 | 77'
+        - '1976 | 76'
+      hardly:
+        - '1974 | 74'
+        - '1971 | 71'

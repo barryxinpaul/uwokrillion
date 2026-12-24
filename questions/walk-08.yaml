@@ -1,0 +1,101 @@
+# Walk 8
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name an engineering program at Western.
+    source: https://eng.uwo.ca/undergraduate/programs
+    checked: 2026-12-24
+    ignore: [engineering]
+    answers:
+      everyone:
+        - Mechanical Engineering
+        - Software Engineering
+      common:
+        - Civil Engineering
+        - Electrical Engineering
+        - Chemical Engineering
+      some:
+        - Mechatronic Systems Engineering | Mechatronics | Mechatronic
+        - Biomedical Engineering
+      few:
+        - Integrated Engineering
+      hardly:
+        - Artificial Intelligence Systems Engineering | AI Engineering | AI Systems | Artificial Intelligence
+
+  - ask: Name a sport with a Western Mustangs women’s team.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Basketball
+        - Ice Hockey | Hockey
+      common:
+        - Rowing
+        - Rugby
+        - Soccer
+        - Swimming
+        - Volleyball
+      some:
+        - Cross Country
+        - Lacrosse
+        - Tennis
+        - Track & Field | Track
+      few:
+        - Badminton
+        - Curling
+        - Field Hockey
+        - Golf
+        - Squash
+        - Ultimate | Ultimate Frisbee
+        - Wrestling
+      hardly:
+        - Fencing
+        - Figure Skating
+        - Ringette
+        - Softball
+        - Table Tennis | Ping Pong
+
+  - ask: Name a premier or party leader with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Jagmeet Singh
+      common:
+        - David Peterson
+        - John Robarts
+      some:
+        - Tim Hudak
+        - Don Getty | Donald Getty
+      few:
+        - Heather Stefanson
+      hardly:
+        - Frank de Jong
+        - Paul McKeever
+        - Elizabeth Weir
+
+  - ask: Name a campus building that starts with S.
+    hint: Go by the start of its full official name.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [building, centre, center, hall]
+    answers:
+      everyone:
+        - Social Science Centre | Soc Sci | SocSci | Social Sciences Centre | Social Science Center | SSC
+        - Saugeen-Maitland Hall | Saugeen
+      common:
+        - Somerville House | Somerville
+      some:
+        - Stevenson Hall
+        - Sydenham Hall
+      few:
+        - Support Services Building
+        - St. James Building
+      hardly:
+        - Stiller Centre
+        - Staging Building
+        - Spencer Hotel and Conference Centre | Spencer Hotel
+        - South Electrical Sub-station

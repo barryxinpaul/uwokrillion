@@ -1,0 +1,116 @@
+# Walk 9
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject that ends in “Studies”.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    ignore: [studies]
+    answers:
+      everyone:
+        - Management and Organizational Studies | MOS | BMOS
+      common:
+        - Film Studies | Film
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
+        - Indigenous Studies
+        - Media and Communication Studies | Media Studies
+      some:
+        - American Studies
+        - Classical Studies | Classics
+        - Disability Studies
+        - Religious Studies
+        - Theatre Studies | Theater Studies
+      few:
+        - Black Studies
+        - Canadian Studies
+        - Childhood and Youth Studies
+        - East Asia Studies | East Asian Studies
+        - Human Rights Studies | Human Rights
+        - Interdisciplinary Studies
+        - Islamic Studies
+        - Italian Studies
+        - Jewish Studies
+        - Leadership Studies
+        - Medieval Studies
+        - Museum and Curatorial Studies
+        - Social Justice and Peace Studies
+        - Theological Studies
+
+  - ask: Name a campus food or coffee spot outside the UCC.
+    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      common:
+        - Einstein's Café | Einsteins
+        - Ivey Eatery
+      some:
+        - Chatime
+        - Purples Café | Purples
+        - Casa Burrito
+      few:
+        - Kaiju Ramen | Kaiju
+        - Bao Kitchen
+        - Jugo Juice
+        - The Grad Club | Grad Club
+        - Lucy's Grab & Go | Lucy's
+      hardly:
+        - Green Leaf Café | Green Leaf
+        - Nucleus Grab & Go | Nucleus
+        - Founders Café | Founders
+        - Café Social
+        - Chambers Café | Chambers
+        - DaVinci's Café | DaVincis | Da Vinci's
+        - Ivey Grab & Go
+        - Talbot Eatery
+
+  - ask: Name an Olympian with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Tessa Virtue
+      common:
+        - Silken Laumann
+        - Marnie McBean
+      few:
+        - Roger Jackson
+        - Lynn Nightingale
+        - Skip Phoenix
+      hardly:
+        - Chuck Dalton
+        - Coulter Osborne
+        - Bill Pataky
+        - Glenn Pettinger
+        - Bob Phibbs
+        - Mike Neary
+        - James Walker
+        - Robert Foxcroft
+        - Mike Inglis
+        - John Kerr
+        - Barbara Olmsted
+        - Eric Smith
+
+  - ask: Name a past president of Western.
+    source: https://www.president.uwo.ca/president/emeriti/
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Amit Chakma
+      common:
+        - Paul Davenport
+      some:
+        - George Pedersen | Knud George Pedersen
+      few:
+        - George Connell | George Edward Connell
+        - W. Sherwood Fox | Sherwood Fox | William Sherwood Fox
+      hardly:
+        - Nathaniel James | Nathaniel Chamney James
+        - Edward Braithwaite | Edward Ernest Braithwaite
+        - G. Edward Hall | George Edward Hall | George Hall
+        - David Williams | David Carlton Williams | D. Carlton Williams
+        - Alan Adlington | Alan Kenneth Adlington

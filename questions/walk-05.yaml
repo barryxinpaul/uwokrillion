@@ -1,0 +1,111 @@
+# Walk 5
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject that starts with M.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Management and Organizational Studies | MOS | BMOS
+        - Mathematics | Math
+        - Medical Sciences | Med Sci
+        - Music
+      common:
+        - Mechanical and Materials Engineering | Mechanical Engineering
+        - Mechatronic Systems Engineering | Mechatronics
+        - Media and Communication Studies | Media Studies
+        - Medicine
+        - Microbiology and Immunology | Microbiology
+      some:
+        - Medical Biophysics
+      few:
+        - Medical Bioinformatics
+        - Medieval Studies
+        - Museum and Curatorial Studies
+
+  - ask: Name a campus building with “Hall” in its name.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [hall, residence]
+    answers:
+      everyone:
+        - Saugeen-Maitland Hall | Saugeen
+      common:
+        - Delaware Hall
+        - Medway Hall
+        - Ontario Hall
+        - Perth Hall
+        - Essex Hall
+      some:
+        - Elgin Hall
+        - Alumni Hall
+        - London Hall
+        - Sydenham Hall
+      few:
+        - Thames Hall
+        - Lambton Hall
+        - Bayfield Hall
+        - Clare Hall
+        - Stevenson Hall
+      hardly:
+        - Westminster Hall
+        - Ursuline Hall
+        - Beaver Hall
+        - Ausable Hall
+
+  - ask: Name a business leader with a Western connection.
+    hint: Counts if they’re on Wikipedia’s list of Western people.
+    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Kevin O'Leary
+      common:
+        - Galen Weston
+        - Prem Watsa
+        - Edward Rogers | Edward Rogers III
+      some:
+        - Matthew Corrin
+        - Christine Magee
+        - George Cope
+      few:
+        - Geoff Beattie
+        - Ray Muzyka
+        - Stephen Gunn | Stephen K. Gunn
+        - Rob McEwen
+        - Dave Nichol
+        - Howard Lindzon
+      hardly:
+        - Thomas Bailey
+        - Henry Cheng
+        - Michael Copeland
+        - Moez Kassam
+        - Arkadi Kuhlmann
+        - Patrick LaForge
+        - Ray Sharma
+        - Benjamin Smith
+        - John Thompson | John M. Thompson
+        - Ray Young | Ray G. Young
+        - Lee Seng Wee
+
+  - ask: Name someone who has been head coach of Mustangs football.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+    checked: 2026-12-24
+    last_names: true
+    answers:
+      everyone:
+        - Greg Marshall
+      common:
+        - Larry Haylor
+        - Michael Faulds
+      few:
+        - John Metras | John P. Metras
+        - Frank Cosentino
+        - Darwin Semotiuk
+      hardly:
+        - Joe Breen
+        - Bill Storen
