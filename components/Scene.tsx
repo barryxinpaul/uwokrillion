@@ -104,7 +104,7 @@ export default function Scene({ steps, className = "" }: { steps: number; classN
       return;
     }
     setWalking(true);
-    const ms = 500 + Math.abs(steps - from) * 14;
+    const ms = Math.min(2600, 500 + Math.abs(steps - from) * 14);
     const start = performance.now();
     let frame = requestAnimationFrame(function tick(t) {
       const k = Math.min(1, Math.max(0, (t - start) / ms));
@@ -168,8 +168,8 @@ export default function Scene({ steps, className = "" }: { steps: number; classN
       <g stroke="#7c5f45" strokeWidth="4" strokeLinecap="round">
         <path d="M52 452H92M52 440H92M58 452V464M86 452V464" />
       </g>
-      <Tree x={40} y={600} s={1.15} /><Tree x={352} y={560} s={0.85} bare /><Tree x={540} y={624} s={1.3} />
-      <Tree x={250} y={496} s={0.8} /><Tree x={516} y={452} s={1} /><Tree x={20} y={380} s={0.85} bare />
+      <Tree x={40} y={600} s={1.15} /><Tree x={300} y={586} s={0.85} bare /><Tree x={540} y={624} s={1.3} />
+      <Tree x={330} y={486} s={0.7} /><Tree x={516} y={452} s={1} /><Tree x={20} y={380} s={0.85} bare />
       <Tree x={210} y={400} s={0.8} /><Tree x={480} y={336} s={0.75} /><Tree x={130} y={326} s={0.7} />
       <Tree x={-90} y={560} s={1.3} /><Tree x={-170} y={470} s={1} bare /><Tree x={-260} y={600} s={1.4} />
       <Tree x={690} y={560} s={1.2} bare /><Tree x={760} y={470} s={1} /><Tree x={-420} y={590} s={1.2} bare />

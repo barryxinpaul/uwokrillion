@@ -209,7 +209,7 @@ export default function Game({ which }: { which: string | null }) {
         <>
           <header className="title"><Wordmark /></header>
           <section className="panel">
-            <p className="lead">Four questions about Western. The rarer your answer, the further {GAME.goose} walks.</p>
+            <p className="lead">Four questions about Western. The rarer your answer, the further {GAME.goose} the goose walks.</p>
             <button className="button" disabled={!walk} onClick={() => setView("ask")}>
               {walk ? "Start walking" : "Waking the goose"}
             </button>
@@ -250,7 +250,7 @@ export default function Game({ which }: { which: string | null }) {
                     onChange={(e) => setText(e.target.value)}
                     maxLength={MAX_ANSWER_LENGTH}
                     aria-label="Your answer"
-                    placeholder="Something nobody else will say"
+                    placeholder="Go for the odd one"
                     autoComplete="off"
                     autoCorrect="off"
                     spellCheck={false}
@@ -266,12 +266,12 @@ export default function Game({ which }: { which: string | null }) {
               {last ? (
                 <>
                   <p className="result"><b>+{last.steps}</b> <span>{last.route}</span></p>
-                  <p className="told"><strong>{last.name}.</strong> {rarity(last, walk.today)}</p>
+                  <p className="said"><strong>{last.name}.</strong> {rarity(last, walk.today)}</p>
                 </>
               ) : (
                 <>
                   <p className="result"><b>+0</b> <span>Stood still</span></p>
-                  <p className="told">{GAME.goose} waited here. On to the next one.</p>
+                  <p className="said">{GAME.goose} waited here. On to the next one.</p>
                 </>
               )}
               <button ref={next} className="button wide" onClick={() => setView(finished(progress!) ? "end" : "ask")}>
@@ -284,7 +284,7 @@ export default function Game({ which }: { which: string | null }) {
 
       {walk && view === "end" && (
         <section className="panel end">
-          <h2 className="made">You got to {place(steps)}.</h2>
+          <h2 className="made">{steps ? `You got to ${place(steps)}.` : "You’re still at the river."}</h2>
           <p className="score">
             <b>{steps}</b> of {MAX_STEPS} steps
             <span className="bars" aria-hidden="true">{bars(stops.map((s) => s?.steps ?? 0))}</span>
@@ -313,7 +313,7 @@ export default function Game({ which }: { which: string | null }) {
                 <p className="yours"><b>{stops[i]?.name ?? "No answer"}</b><span>+{stops[i]?.steps ?? 0}</span></p>
                 {reveal?.[i] && (
                   <p className="fine">
-                    Hardly anyone says {reveal[i].rarest.filter((r) => r !== stops[i]?.name).slice(0, 3).join(", or ")}.{" "}
+                    Rare ones: {reveal[i].rarest.filter((r) => r !== stops[i]?.name).slice(0, 3).join("; ")}.{" "}
                     <a href={reveal[i].source} target="_blank" rel="noreferrer">Source</a>
                   </p>
                 )}

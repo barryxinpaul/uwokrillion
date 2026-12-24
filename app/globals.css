@@ -75,7 +75,7 @@ input::placeholder { color: #6f6877; opacity: 1; }
 .result { display: flex; align-items: baseline; gap: 0.6rem; }
 .result b { font: 400 3rem/1 "Caprasimo", serif; color: var(--accent); }
 .result span { font-weight: 700; }
-.told { margin: 0.35rem 0 1rem; text-wrap: pretty; }
+.said { margin: 0.35rem 0 1rem; text-wrap: pretty; }
 
 /* the end scrolls */
 .game.end { height: auto; min-height: var(--seen); overflow-x: clip; overflow-y: visible; }
@@ -93,7 +93,7 @@ input::placeholder { color: #6f6877; opacity: 1; }
 
 .help { border: 0; border-radius: 24px; padding: 0; margin: auto; width: min(30rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); background: var(--card); color: var(--ink); }
 .help::backdrop { background: rgb(31 27 36 / 0.45); }
-.help > div { padding: 1.5rem; }
+.help > div { padding: 1.5rem; outline: none; }
 .help h2 { font-size: 1.75rem; margin-bottom: 0.6rem; }
 .help h3 { font-size: 1.0625rem; margin-bottom: 0.15rem; }
 .help p { margin-bottom: 0.9rem; }
@@ -125,8 +125,9 @@ input::placeholder { color: #6f6877; opacity: 1; }
   .panel { position: absolute; left: max(4vw, 2rem); bottom: 9vh; width: 410px; border-radius: 26px; padding: 1.5rem; }
   .ask .panel, .told .panel { bottom: auto; top: 24vh; }
   .panel h2 { font-size: 1.75rem; }
-  .game.end { height: auto; min-height: max(100dvh, 560px); }
+  .game.end { height: auto; min-height: max(100dvh, 560px); padding: 4.5rem 0 3rem; }
   .game.end .scene { position: fixed; }
-  .panel.end { position: relative; bottom: auto; margin: 4.5rem 0 3rem; width: 460px; }
+  .panel.end { position: relative; bottom: auto; margin: 0; width: 460px; padding-bottom: 1.5rem; }
 }
+@media (max-height: 520px) and (max-width: 819px) { .title { padding-top: 0.5rem; } .wordmark { font-size: 2.25rem; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

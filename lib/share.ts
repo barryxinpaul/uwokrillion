@@ -13,5 +13,5 @@ export type ShareInput = { n: number | "warmup"; stops: number[]; practice: bool
 export function shareText({ n, stops, practice, url }: ShareInput): string {
   const total = stops.reduce((a, b) => a + b, 0);
   const title = n === "warmup" ? `${GAME.name}, warm-up` : `${GAME.name} no. ${n}${practice ? " (practice)" : ""}`;
-  return [title, `${bars(stops)}  ${total}/${MAX_STEPS} steps`, `${GAME.goose} got to ${place(total)}`, url].join("\n");
+  return [title, `${bars(stops)}  ${total}/${MAX_STEPS} steps`, total ? `${GAME.goose} got to ${place(total)}` : `${GAME.goose} never left the river`, url].join("\n");
 }

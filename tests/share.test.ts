@@ -17,6 +17,10 @@ test("practice and the warm-up say what they are", () => {
   assert.match(shareText({ n: "warmup", stops: [1, 1, 1, 1], practice: true, url }), /^Up the Hill, warm-up\n/);
 });
 
+test("a walk that went nowhere", () => {
+  assert.match(shareText({ n: 4, stops: [0, 0, 0, 0], practice: false, url }), /· · · ·  0\/400 steps\nGus never left the river/);
+});
+
 test("bars cover the whole range", () => {
   assert.equal(bars([0, 1, 12, 13, 50, 99, 100]), "· ▁ ▁ ▁ ▄ █ █");
 });

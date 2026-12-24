@@ -10,7 +10,7 @@ export default function Help({ open, close }: { open: boolean; close: () => void
   }, [open]);
   return (
     <dialog ref={ref} className="help" onClose={close} onClick={(e) => e.target === ref.current && close()} aria-labelledby="help-title">
-      <div>
+      <div tabIndex={-1} autoFocus ref={(el) => void el?.setAttribute("autofocus", "")}>
         <h2 id="help-title">How it works</h2>
         <p>
           Four questions a day about Western, the same for everyone. Give a right answer that few people would think of.
@@ -28,7 +28,10 @@ export default function Help({ open, close }: { open: boolean; close: () => void
           Our lists have gaps. If a guess is refused we keep the words, not who typed them, so the list can be fixed.
         </p>
         <h3>What we store</h3>
-        <p>Your scores and streak stay on this device. A cookie with a random number stops one person being counted twice.</p>
+        <p>
+          Your scores and streak stay on this device. Today’s answers are counted without your name. A cookie with a random
+          number stops one person being counted twice.
+        </p>
         <button className="button" onClick={close}>Got it</button>
         <p className="fine">Made by a student for fun. {GAME.name} isn’t affiliated with Western University or with Krillion.</p>
       </div>
