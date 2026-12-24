@@ -3,23 +3,25 @@
 # How to write your own: docs/writing-questions.md
 placeholder: true
 questions:
-  - ask: Name a Western course subject that’s one word ending in “-ology”.
+  - ask: Name a Western course subject with a word ending in “-ology”.
     source: https://www.westerncalendar.uwo.ca/Courses.cfm
     checked: 2026-12-24
     answers:
       everyone:
-        - Biology
-        - Psychology
+        - Biology | Bio
+        - Psychology | Psych
       common:
         - Sociology
-        - Kinesiology
+        - Kinesiology | Kin
       some:
         - Anthropology
         - Physiology
+        - Microbiology and Immunology | Microbiology | Immunology
       few:
         - Pharmacology
         - Epidemiology
         - Pathology
+        - Anatomy and Cell Biology | Cell Biology
       hardly:
         - Thanatology
 
@@ -30,38 +32,33 @@ questions:
       everyone:
         - Western Alumni Stadium | TD Stadium | Alumni Stadium
       common:
-        - Thompson Arena | Thompson Recreation & Athletic Centre
+        - Thompson Arena | Thompson Recreation & Athletic Centre | TRAC | Thompson | The Arena
         - Alumni Hall
       some:
-        - Western Student Recreation Centre | The Rec | Rec Centre | WSRC
+        - Western Student Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Gym | WSRC
         - Labatt Park
       few:
-        - Mustangs Field
+        - Mustangs Field | Mustang Field
       hardly:
         - Alumni Field
         - Stronach Park
         - Doug Wells Rowing Centre | Fanshawe Lake
 
-  - ask: Name an Ontario MPP or minister with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a Western course subject that starts with B.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
     checked: 2026-12-24
-    last_names: true
     answers:
+      everyone:
+        - Biology | Bio
+        - Business Administration | Business | HBA | Commerce | Business Admin
       common:
-        - Deb Matthews
-        - Chris Bentley
+        - Biochemistry | Biochem
       some:
-        - Rod Phillips
-        - Peggy Sattler
-        - Tim Hudak
+        - Biomedical Engineering
+        - Biostatistics
       few:
-        - Elizabeth Witmer
-        - Laurel Broten
-        - Steve Peters
-        - Janet Ecker
-      hardly:
-        - John Wilkinson
+        - Black Studies
 
   - ask: Name a Western course subject that starts with H.
     hint: Go by the academic calendar.
@@ -69,7 +66,7 @@ questions:
     checked: 2026-12-24
     answers:
       everyone:
-        - Health Sciences | Health Sci
+        - Health Sciences | Health Sci | Health | Health Science | Health Studies
         - History
       some:
         - History of Science

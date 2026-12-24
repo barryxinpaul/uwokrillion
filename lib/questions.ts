@@ -40,8 +40,9 @@ export function checkWalk(file: string, raw: unknown): Checked {
     const ask = text("ask");
     if (!ask) bad(`${where}: "ask" is missing`);
     else if (ask.length > 90) warnings.push(`${file}: ${where} is ${ask.length} characters. Under 90 fits a phone`);
-    const source = text("source");
-    if (!/^https?:\/\/\S+$/.test(source)) bad(`${where}: "source" must be a link`);
+    const source = (Array.isArray(q.source) ? q.source : [q.source ?? ""]).map((s) => String(s).trim());
+    if (!source.length || source.some((s) => !/^https?:\/\/\S+$/.test(s)))
+      bad(`${where}: "source" must be a link, or a list of links`);
     const checked = q.checked === undefined ? "" : String(q.checked);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(checked) || Number.isNaN(Date.parse(checked)))
       bad(`${where}: "checked" must be the date you checked the source, like 2027-01-05`);

@@ -5,49 +5,51 @@ placeholder: true
 questions:
   - ask: Name a building on campus.
     hint: Names and short codes both work.
-    source: https://uwo.ca/about/visit/buildings.html
+    source:
+      - https://uwo.ca/about/visit/buildings.html
+      - https://residence.uwo.ca/buildings/all
     checked: 2026-12-24
-    ignore: [building, library, centre, center]
+    ignore: [building, library, centre, center, hall, residence]
     answers:
       everyone:
         - University Community Centre | UCC | University Community Center
         - D.B. Weldon Library | Weldon | DB Weldon | WL
-        - University College | UC
+        - University College | UC | UC Hill | Middlesex Memorial Tower | UC Tower
       common:
-        - Richard Ivey Building | Ivey | Ivey Building | Ivey School of Business | IVEY
+        - Richard Ivey Building | Business Building | Business School | Ivey | Ivey Building | Ivey School of Business | IVEY
         - Social Science Centre | Soc Sci | SocSci | Social Sciences Centre | Social Science Center | SSC
         - Natural Sciences Centre | Nat Sci | NatSci | Natural Science Centre | Natural Sciences Center | NSC
-        - Western Student Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
+        - Western Student Recreation Centre | Gym | Student Recreation Centre | Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
         - Allyn and Betty Taylor Library | Taylor | Taylor Library
       some:
-        - Middlesex College | MC
-        - Talbot College | TC
+        - Middlesex College | Middlesex | MC
+        - Talbot College | Talbot | TC
         - Thames Hall
         - Alumni Hall
-        - Arts & Humanities Building | AHB | Arts and Humanities
-        - Physics & Astronomy Building | Physics | PAB
-        - Arthur & Sonia Labatt Health Sciences Building | Labatt Health Sciences Building | Health Sciences Building | HSB
+        - Arts & Humanities Building | AHB | Arts Building
+        - Physics & Astronomy Building | Physics | Physics Building | PAB
+        - Arthur & Sonia Labatt Health Sciences Building | Health Sciences | Health Sci | Labatt Health Sciences Building | Health Sciences Building | HSB
         - Alexander Charles Spencer Engineering Building | Spencer Engineering | Spencer Engineering Building | SEB
         - Western Student Services Building | Student Services | WSSB
       few:
-        - FIMS & Nursing Building | FNB | FIMS
+        - FIMS & Nursing Building | FNB | FIMS | Nursing | FIMS Building
         - North Campus Building | NCB
         - Thompson Engineering Building | Thompson Engineering | TEB
         - Amit Chakma Engineering Building | Amit Chakma | Chakma | Chakma Building | ACEB
         - Somerville House | Somerville
         - Stevenson Hall
-        - Josephine Spencer Niblett Faculty of Law Building | Law Building | Josephine Spencer Niblett Building
+        - Josephine Spencer Niblett Faculty of Law Building | Law | Law Building | Law School | Faculty of Law | Josephine Spencer Niblett Building
         - Thompson Recreation & Athletics Centre | Thompson Arena | TRAC
         - Ronald D. Schmeichel Building for Entrepreneurship and Innovation | Schmeichel | Schmeichel Building | SEI
         - Western Alumni Stadium | TD Stadium | Alumni Stadium
         - Cronyn Observatory | Hume Cronyn Observatory | Cronyn
         - Chemistry Building
-        - Medical Sciences Building
-        - Dental Sciences Building
-        - Music Building
-        - Biological & Geological Sciences Building
-        - John George Althouse Faculty of Education Building | Althouse | Althouse College | Faculty of Education
-        - John Labatt Visual Arts Centre | Visual Arts Centre | John Labatt Visual Arts Building
+        - Medical Sciences Building | Med Sci | Med Sciences | MSB
+        - Dental Sciences Building | Dentistry Building | Dental | DSB
+        - Music Building | Music Faculty
+        - Biological & Geological Sciences Building | Biology Building | Bio Geo | BGS
+        - John George Althouse Faculty of Education Building | Education | Teachers College | John George Althouse | Althouse | Althouse College | Faculty of Education
+        - John Labatt Visual Arts Centre | Visual Arts | Visual Arts Building | John Labatt Visual Arts Building
         - McIntosh Gallery
         - Laurene O. Paterson Building | Western Science Centre
         - Kresge Building
@@ -98,6 +100,13 @@ questions:
         - Advanced Facility For Avian Research | AFAR
         - Western Tennis Club
         - The Collider
+        - Ausable Hall
+        - Beaver Hall
+        - St. James Building
+        - Academic Pavilion
+        - Bio-Medical Research Facility
+        - Lawson Hall
+        - Spencer Hotel and Conference Centre | Spencer Hotel | Ivey Spencer
 
   - ask: Name a language, besides English, with its own course subject at Western.
     source: https://www.westerncalendar.uwo.ca/Courses.cfm
@@ -136,56 +145,42 @@ questions:
         - Queen's University | Queens
       common:
         - McMaster University | Mac
-        - University of Waterloo
-        - Wilfrid Laurier University | Laurier
+        - University of Waterloo | UWaterloo
+        - Wilfrid Laurier University | Laurier | WLU
         - York University
       some:
         - University of Guelph
         - University of Ottawa | uOttawa
-        - Toronto Metropolitan University | TMU | Ryerson
+        - Toronto Metropolitan University | TMU | Ryerson | Toronto Met
         - Carleton University
         - Brock University
         - University of Windsor
       few:
         - Trent University
         - Lakehead University
-        - Ontario Tech University | Ontario Tech | UOIT
+        - Ontario Tech University | Ontario Tech | UOIT | OTU
         - Laurentian University
       hardly:
         - Nipissing University
         - Algoma University
         - Royal Military College of Canada | RMC | Royal Military College
 
-  - ask: Name a chancellor of Western, past or present.
-    source: https://uwo.ca/univsec/about/chancellor/past.html
+  - ask: Name a festival or yearly event in London.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
     checked: 2026-12-24
-    last_names: true
     answers:
+      everyone:
+        - Western Fair
       common:
-        - Kelly Meighen
-        - Jack Cowin
-        - Linda Hasenfratz
-      some:
-        - Arthur Labatt
-        - Joseph Rotman
-        - John Robarts | John Parmenter Robarts
-        - Isaac Hellmuth
+        - Sunfest
+        - Rock the Park
+        - London Ribfest | Ribfest | Rib Fest | London Rib Fest
+        - Pride London | Pride
       few:
-        - Peter Godsoe | Peter C. Godsoe
-        - Richard M. Ivey | Richard Macaulay Ivey
-        - Richard G. Ivey | Richard Green Ivey
-        - David Weldon | David Black Weldon
-        - John Thompson | John M. Thompson
+        - Home County Folk Festival | Home County | Home County Music & Art Festival
+        - London Fringe | Fringe Festival | Fringe | London Fringe Theatre Festival
+        - Nuit Blanche
       hardly:
-        - Reva Gerstein
-        - Eleanor Clitheroe
-        - Grant Reuber | Grant Louis Reuber
-        - Allyn Taylor | John Allyn Taylor
-        - Alfred Peache
-        - Richard Meredith | Richard Martin Meredith
-        - William Roche | William James Roche
-        - Henry Cockshutt
-        - Howard Ferguson | George Howard Ferguson
-        - Arthur Ford | Arthur Rutherford Ford
-        - Verschoyle Cronyn | Verschoyle Philip Cronyn
-        - Albert Trueman | Albert William Trueman
+        - Forest City Film Festival | FCFF
+        - LOLA | London Ontario Live Arts Festival
+        - WordFest | Words Festival | Words

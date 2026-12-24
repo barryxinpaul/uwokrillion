@@ -15,7 +15,7 @@ questions:
         - Dentistry
         - Disability Studies
       few:
-        - Digital Communication
+        - Digital Communication | Digital Communications
         - Digital Humanities
 
   - ask: Name a Western course subject that starts with I.
@@ -24,14 +24,14 @@ questions:
     checked: 2026-12-24
     answers:
       common:
-        - Indigenous Studies
+        - Indigenous Studies | First Nations Studies
         - International Relations | IR
         - Italian
       some:
-        - Integrated Science
+        - Integrated Science | WISc | Western Integrated Science
       few:
         - Integrated Engineering
-        - Intercultural Communications
+        - Intercultural Communications | Intercultural Communication
         - Interdisciplinary Studies
         - Islamic Studies
         - Italian Studies
@@ -42,11 +42,11 @@ questions:
     checked: 2026-12-24
     answers:
       common:
-        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
-        - Geography and Environment | Geography
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Geography and Environment | Geography | Geo
         - German
       some:
-        - Greek
+        - Greek | Ancient Greek
       few:
         - Global Great Books
         - Global Social Innovation
@@ -63,20 +63,20 @@ questions:
         - Queen's University | Queens
       common:
         - McMaster University | Mac
-        - University of Waterloo
-        - Wilfrid Laurier University | Laurier
+        - University of Waterloo | UWaterloo
+        - Wilfrid Laurier University | Laurier | WLU
         - York University
       some:
         - University of Guelph
         - University of Ottawa | uOttawa
-        - Toronto Metropolitan University | TMU | Ryerson
+        - Toronto Metropolitan University | TMU | Ryerson | Toronto Met
         - Carleton University
         - Brock University
         - University of Windsor
       few:
         - Trent University
         - Lakehead University
-        - Ontario Tech University | Ontario Tech | UOIT
+        - Ontario Tech University | Ontario Tech | UOIT | OTU
         - Laurentian University
       hardly:
         - Nipissing University

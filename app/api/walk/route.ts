@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { GAME } from "@/lib/config";
 import { nextMidnight, walkDay } from "@/lib/day";
+import { isNumeric } from "@/lib/game";
 import { findWalk, now, todayNumber, walkCount } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
@@ -20,7 +21,7 @@ export function GET(req: NextRequest) {
       walkCount,
       rerun: found.rerun,
       placeholder: found.walk.placeholder,
-      prompts: found.walk.prompts.map(({ ask, hint }) => ({ ask, hint })),
+      prompts: found.walk.prompts.map((p) => ({ ask: p.ask, hint: p.hint, numeric: isNumeric(p) })),
       now: at.getTime(),
       next: nextMidnight(at).getTime(),
     },

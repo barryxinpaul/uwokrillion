@@ -13,24 +13,19 @@ export default function Help({ open, close }: { open: boolean; close: () => void
       <div tabIndex={-1} autoFocus ref={(el) => void el?.setAttribute("autofocus", "")}>
         <h2 id="help-title">How it works</h2>
         <p>
-          Four questions a day about Western, the same for everyone. Give a right answer that few people would think of.
-          Weldon barely gets you moving. Something odd gets you up to 100 steps.
+          Four questions a day, the same for everyone. The fewer people who’d give your answer, the more steps it’s worth, up
+          to 100 each. At 400, {GAME.goose} is on top of the tower.
         </p>
-        <p>You get three tries a question, and there’s no clock. Four hundred steps is the top of the tower.</p>
+        <p>No clock. You get three tries a question, and your first miss is free.</p>
         <h3>Who decides what’s rare?</h3>
         <p>
-          We do, for now. Each answer has a guess at how many people in 100 would say it, and those guesses set today’s
-          steps. Once 30 people have answered a question, you’ll also see how many said the same as you. Past walks mix those
-          real answers in.
+          For now, we guess how many people in 100 would say it. Once 30 people have answered, you’ll also see how many
+          agreed with you.
         </p>
-        <h3>Sure you were right?</h3>
+        <h3>What we keep</h3>
         <p>
-          Our lists have gaps. If a guess is refused we keep the words, not who typed them, so the list can be fixed.
-        </p>
-        <h3>What we store</h3>
-        <p>
-          Your scores and streak stay on this device. Today’s answers are counted without your name. A cookie with a random
-          number stops one person being counted twice.
+          Your score and streak stay on this device. Answers are counted without names, using a random cookie. Refused ones
+          are kept too, so we can fix our lists.
         </p>
         <button className="button" onClick={close}>Got it</button>
         <p className="fine">Made by a student for fun. {GAME.name} isn’t affiliated with Western University or with Krillion.</p>

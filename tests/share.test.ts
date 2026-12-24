@@ -8,7 +8,7 @@ const url = "https://example.test";
 test("the exact text", () => {
   assert.equal(
     shareText({ n: 4, stops: [10, 73, 0, 100], practice: false, url }),
-    "Up the Hill no. 4\n▁ ▆ · █  183/400 steps\nGus got to the bottom of the hill\nhttps://example.test",
+    "Up the Hill no. 4\n▁ ▆ · █  183/400 steps\nGus got to the lower slope\nhttps://example.test",
   );
 });
 

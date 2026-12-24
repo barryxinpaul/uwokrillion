@@ -39,19 +39,21 @@ Put each answer under the level that fits. Out of 100 students, how many would s
 | Level | We take it to mean | Steps |
 |---|---|---|
 | `everyone` | 40 in 100 | 10 |
-| `common` | 20 | 27 |
-| `some` | 8 | 49 |
-| `few` | 3 | 73 |
+| `common` | 20 | 30 |
+| `some` | 8 | 50 |
+| `few` | 3 | 75 |
 | `hardly` | 1 | 100 |
 
-These are guesses and the game says so to players. You don't need to use every level.
+Players see this table under every result, and the game says these are guesses. You don't need to use every level.
 
 ## What makes a good question
 
 - The answer list is closed. "Name a residence" has a list. "Name a good study spot" doesn't.
 - Everyone has something to say, and there's something hard to find. Five answers is the minimum; ten to thirty is comfortable.
-- One page settles arguments. That page is your `source`, and players get a link to it afterwards.
-- List every right answer you can. A right answer that gets refused is what annoys people most.
+- One page settles arguments. That page is your `source`, and players get a link to it afterwards. If it takes two pages, make `source` a list.
+- An ordinary student can name three answers without looking anything up.
+- List every right answer you can, and the short ways people say it. A right answer that gets refused is what annoys people most. "Nursing" was missing from the faculties and schools list, and it was the first thing a playtester ran into. The first refused answer on each question is free, but that only softens it.
+- If every answer is a number, like bus routes, the game turns words away without using a try.
 
 ## Check your work
 

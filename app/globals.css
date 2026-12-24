@@ -75,7 +75,27 @@ input::placeholder { color: #6f6877; opacity: 1; }
 .result { display: flex; align-items: baseline; gap: 0.6rem; }
 .result b { font: 400 3rem/1 "Caprasimo", serif; color: var(--accent); }
 .result span { font-weight: 700; }
-.said { margin: 0.35rem 0 1rem; text-wrap: pretty; }
+.ladder { width: 100%; border-collapse: collapse; margin-bottom: 0.9rem; font-size: 0.8125rem; text-align: center; font-variant-numeric: tabular-nums; }
+.ladder th { text-align: left; font-weight: 500; color: var(--soft); white-space: nowrap; }
+.ladder td { color: var(--soft); padding: 2px 0; width: 13.5%; }
+.ladder td[aria-current] { background: var(--accent); color: #fff; font-weight: 700; }
+.ladder tr:first-child td { border-radius: 8px 8px 0 0; }
+.ladder tr:last-child td { border-radius: 0 0 8px 8px; }
+.said .link { min-height: 0; padding: 0.4rem 0; }
+.said { margin: 0.35rem 0 0.6rem; text-wrap: pretty; }
+
+/* While playing, the hill has its own fixed space and the card its own, so neither moves the other. */
+@media (max-width: 819px), (max-height: 499px) {
+  .ask .panel, .told .panel { min-height: 356px; display: flex; flex-direction: column; }
+  .ask .scene, .told .scene { flex: none; height: calc(var(--seen) - 356px - 0.75rem); }
+  .ask .panel, .told .panel { position: absolute; bottom: 0; }
+  .told .panel > div { flex: 1; display: flex; flex-direction: column; }
+  .told .panel .button { margin-top: auto; }
+}
+@media (max-width: 819px) and (max-height: 520px), (max-height: 499px) {
+  .ask .panel, .told .panel { min-height: 250px; }
+  .ask .scene, .told .scene { height: calc(var(--seen) - 250px); }
+}
 
 /* the end scrolls */
 .game.end { height: auto; min-height: var(--seen); overflow-x: clip; overflow-y: visible; }

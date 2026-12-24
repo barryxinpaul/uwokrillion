@@ -4,86 +4,102 @@
 placeholder: true
 questions:
   - ask: Name one of Western’s faculties or schools.
-    source: https://en.wikipedia.org/wiki/University_of_Western_Ontario
+    source:
+      - https://en.wikipedia.org/wiki/University_of_Western_Ontario
+      - https://uwo.ca/fhs/schools/index.html
     checked: 2026-12-24
-    ignore: [faculty, of, school]
+    ignore: [faculty, of, school, for]
     answers:
       everyone:
-        - Ivey Business School | Ivey | Ivey School of Business | Business
+        - Ivey Business School | Ivey | Ivey School of Business | Business | HBA
+        - Faculty of Engineering | Western Engineering | Eng
       common:
-        - Faculty of Engineering | Western Engineering
         - Faculty of Science
-        - Faculty of Social Science | Social Sciences | Soc Sci
-        - Faculty of Health Sciences | Health Science
+        - Faculty of Social Science | Social Sciences | Soc Sci | SocSci
+        - Faculty of Health Sciences | Health Science | Health Sci
+        - Schulich School of Medicine & Dentistry | Schulich | Medicine | Dentistry | Med School | Medical School | Medical | Med | Dental School | Dental
       some:
-        - Schulich School of Medicine & Dentistry | Schulich | Medicine | Dentistry
         - Faculty of Law | Western Law
-        - Faculty of Arts & Humanities | Arts
+        - Faculty of Arts & Humanities | Arts | Humanities
+        - School of Nursing | Nursing | Arthur Labatt Family School of Nursing
+        - School of Kinesiology | Kinesiology | Kin
       few:
-        - Faculty of Information & Media Studies | FIMS
-        - Faculty of Education
-      hardly:
+        - Faculty of Information & Media Studies | FIMS | Media | Media Studies | Information and Media | Journalism
+        - Faculty of Education | Teachers College | Althouse | Teaching
         - Don Wright Faculty of Music | Music
+      hardly:
+        - School of Health Studies | Health Studies
+        - School of Physical Therapy | Physical Therapy | Physiotherapy | Physio | PT
+        - School of Occupational Therapy | Occupational Therapy | OT
+        - School of Communication Sciences and Disorders | Communication Sciences and Disorders | Audiology | Speech Pathology
+        - School of Food and Nutritional Sciences | Food and Nutritional Sciences | Food and Nutrition | Nutrition | Foods and Nutrition
+        - School of Mathematical and Statistical Sciences | Mathematical and Statistical Sciences | Math
+        - SASAH | School for Advanced Studies in the Arts & Humanities | School of Advanced Studies in Arts & Humanities
 
   - ask: Name a place to buy food or drink in the UCC.
-    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+    source:
+      - https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+      - https://westernusc.ca/services
     checked: 2026-12-24
     ignore: [cafe]
     answers:
       everyone:
         - Tim Hortons | Tims | Timmies | Tim Horton's
-        - Starbucks
+        - Starbucks | Sbux
       common:
         - The Spoke
         - Subway
-        - Manchu Wok
+        - Manchu Wok | Manchu
       some:
         - The Wave
-        - Bento Sushi
-        - Paramount
+        - Bento Sushi | Bento | Sushi
+        - Paramount | Paramount Fine Foods
+        - Pizza
+        - Grocery Checkout | Grocery Store
       few:
-        - Jugo Juice
-        - Angry Goose
+        - Jugo Juice | Jugo
+        - Angry Goose | Goose
       hardly:
-        - Build Your Bowl
-        - The Cove
+        - Build Your Bowl | Bowls
+        - The Cove | Cove
 
-  - ask: Name a writer or cartoonist with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a sports team from London, Ontario, past or present.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
     checked: 2026-12-24
-    last_names: true
     answers:
       everyone:
-        - Alice Munro
+        - London Knights | Knights
       common:
-        - Michael Ondaatje
+        - Western Mustangs | Mustangs
+        - London Lightning | Lightning
       some:
-        - Bryan Lee O'Malley
-        - David Shore
+        - London Majors | Majors
+        - Fanshawe Falcons | Falcons
       few:
-        - Tomson Highway
-        - Joan Barfoot
-        - Emily Austin
-        - Penn Kemp
+        - FC London
+        - London Nationals | Nationals
       hardly:
-        - Shirley Barrie
-        - Clare Bice
-        - André Narbonne
-        - Paul Vermeersch
-        - Uche Eze
-        - Deepak Sethi
-        - Howard Lindzon
-        - Sam Maggs
+        - London Beefeaters | Beefeaters
+        - London Tigers | Tigers
+        - London Werewolves | Werewolves
+        - London Monarchs | Monarchs
+        - London Tecumsehs | Tecumsehs
+        - London Lasers | Lasers
+        - London Blue Devils | Blue Devils
+        - London St. George's RFC | St. George's
+        - London City Soccer Club | London City
+        - Forest City London
 
   - ask: Name a London Transit route that leaves from campus.
     hint: Numbers only.
-    source: https://www.londontransit.ca/plan-a-trip/fanshawe-western-students
+    source:
+      - https://www.londontransit.ca/plan-a-trip/fanshawe-western-students
+      - https://en.wikipedia.org/wiki/London_Transit
     checked: 2026-12-24
     ignore: [route, bus]
     answers:
       everyone:
-        - '2'
+        - '2 | 2A | 2B'
         - '6'
       common:
         - '102'
@@ -97,5 +113,7 @@ questions:
         - '90'
         - '93'
         - '94'
+        - '31'
+        - '33'
       hardly:
         - '127'

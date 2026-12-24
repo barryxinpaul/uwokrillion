@@ -33,54 +33,44 @@ questions:
         - University of Waterloo
       some:
         - University of Alberta | U of A
-        - University of Calgary
+        - University of Calgary | U of C
         - University of Ottawa | uOttawa
       few:
         - Dalhousie University | Dal
-        - University of Manitoba
+        - University of Manitoba | U of M
         - Université de Montréal | University of Montreal | UdeM
       hardly:
         - Université Laval | Laval
         - University of Saskatchewan | USask
 
-  - ask: Name a doctor or scientist with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a campus building that starts with L.
+    hint: What people call it counts.
+    source: https://uwo.ca/about/visit/buildings.html
     checked: 2026-12-24
-    last_names: true
+    ignore: [building, hall, centre, center]
     answers:
       everyone:
-        - Frederick Banting
+        - Josephine Spencer Niblett Faculty of Law Building | Law | Law Building | Law School | Faculty of Law | Josephine Spencer Niblett Building
+        - London Hall
       common:
-        - Roberta Bondar
-        - Margaret Chan
+        - Arthur & Sonia Labatt Health Sciences Building | Health Sciences | Health Sci | Labatt Health Sciences Building | Health Sciences Building | HSB
       some:
-        - Adrian Owen
-        - Jennifer Gunter | Jen Gunter
+        - Lambton Hall
       few:
-        - Charles Drake | Charles George Drake
-        - Gabriel Leung
-        - J. Carson Mark | Carson Mark
-        - Donald Rix | Don Rix
-        - Mel Goodale | Melvyn Goodale
+        - John Labatt Visual Arts Centre | Visual Arts | Visual Arts Building | John Labatt Visual Arts Building
       hardly:
-        - Robert Dynes | Robert C. Dynes
-        - Donald Bradley | Donald Charlton Bradley
-        - Robert Uffen
-        - Kelly Metcalfe
-        - Alexander Dewdney
-        - Robert Arntfield
-        - Sudi Devanesen
-        - Michael Stuart
+        - Lawson Hall
+        - Laurene O. Paterson Building | Western Science Centre
+        - LIDAR | Light Detection and Ranging Research Facility
 
   - ask: Name a campus building that starts with M.
-    hint: Go by the start of its full official name.
+    hint: What people call it counts.
     source: https://uwo.ca/about/visit/buildings.html
     checked: 2026-12-24
     ignore: [building, hall]
     answers:
       everyone:
-        - Middlesex College | MC
+        - Middlesex College | Middlesex | MC
       common:
         - Medway Hall | Medway-Sydenham Hall
         - Music Building

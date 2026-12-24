@@ -31,6 +31,7 @@ test("each mistake gets its own message", () => {
   assert.match(errors({ questions: [question()] }), /exactly 4 questions, found 1/);
   assert.match(errors(walk({ ask: "" })), /"ask" is missing/);
   assert.match(errors(walk({ source: "wikipedia" })), /"source" must be a link/);
+  assert.match(errors(walk({ source: ["https://a.test", "nope"] })), /"source" must be a link/);
   assert.match(errors(walk({ checked: "yesterday" })), /"checked" must be the date/);
   assert.match(errors(walk({ awnsers: 1 })), /don't know what "awnsers" is/);
   assert.match(errors(walk({ answers: { rare: ["x"] } })), /"rare" isn't a level/);

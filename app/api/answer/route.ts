@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { MAX_ANSWER_LENGTH, STOPS } from "@/lib/config";
-import { judge, score, type Reply } from "@/lib/game";
+import { examples, judge, score, type Reply } from "@/lib/game";
 import { LIMITS, MAX_BODY } from "@/lib/limits";
 import { normalize } from "@/lib/match";
 import { address, findWalk, hash, knownPlayer, newPlayer, PLAYER_COOKIE, quietly, store } from "@/lib/server";
@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
   } catch {
     return no(400, "That didn't make sense.");
   }
-  const { n, stop, text, used } = body ?? {};
+  const { n, stop, text, used, last } = body ?? {};
   if (
     typeof text !== "string" ||
     !text.trim() ||
@@ -71,7 +71,7 @@ export async function POST(req: NextRequest) {
     }
     reply = score(name, guess, count, !found.today);
   } else {
-    reply = judged;
+    reply = judged.result === "miss" && last === true ? { ...judged, examples: examples(prompt) } : judged;
     if (judged.result === "miss" && found.today)
       await quietly(store.miss(prompt.id, normalize(text).slice(0, MAX_ANSWER_LENGTH)), undefined);
   }

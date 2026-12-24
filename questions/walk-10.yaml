@@ -4,7 +4,9 @@
 placeholder: true
 questions:
   - ask: Name a Western library, open now or long gone.
-    source: https://en.wikipedia.org/wiki/Western_Libraries
+    source:
+      - https://en.wikipedia.org/wiki/Western_Libraries
+      - https://uwo.ca/about/visit/buildings.html
     checked: 2026-12-24
     ignore: [library]
     answers:
@@ -24,24 +26,43 @@ questions:
         - Engineering Library
         - Natural Sciences Library
         - Sciences Library
+        - Beryl Ivey Library | Brescia Library
 
-  - ask: Name a department in the Faculty of Science.
-    source: https://uwo.ca/sci/departments/index.html
+  - ask: Name something you can study in the Faculty of Science.
+    source:
+      - https://www.uwo.ca/sci/undergraduate/future_students/academic_programs/index.html
+      - https://www.westerncalendar.uwo.ca/Courses.cfm
     checked: 2026-12-24
-    ignore: [department, of]
     answers:
       everyone:
         - Biology | Bio
-        - Computer Science | CS | Comp Sci
-      common:
+        - Computer Science | Comp Sci | CS | Compsci | Computing
         - Chemistry | Chem
         - Mathematics | Math
+      common:
+        - Physics
+        - Statistical Sciences | Statistics | Stats | Statistical Science
+        - Actuarial Science | Act Sci | Actuarial
+        - Medical Sciences | Med Sci | Med Sciences | Medical Science
+        - Calculus | Calc
       some:
-        - Physics and Astronomy | Physics
+        - Earth Sciences | Earth Science | Geology
+        - Environmental Science | Enviro Sci | Env Sci | Environmental Studies
+        - Data Science
+        - Applied Mathematics | Applied Math
+        - Astronomy | Astro
+        - Biochemistry | Biochem
+        - Neuroscience | Neuro | Neurosci
+        - Microbiology and Immunology | Microbiology | Immunology
+        - Physiology
+        - Pharmacology | Pharm
       few:
-        - Statistical and Actuarial Sciences | Statistics | Stats | Actuarial Science
+        - Integrated Science | WISc | Western Integrated Science
+        - Financial Modelling | Financial Modeling | Finance
+        - Medical Biophysics | Biophysics
+        - Pathology
       hardly:
-        - Earth Sciences | Earth Science
+        - Medical Bioinformatics
 
   - ask: Name a Western course subject that starts with P.
     hint: Go by the academic calendar.
@@ -49,42 +70,52 @@ questions:
     checked: 2026-12-24
     answers:
       everyone:
-        - Philosophy
+        - Philosophy | Phil
         - Physics
-        - Political Science | Poli Sci
+        - Political Science | Poli Sci | Politics | Poli
         - Psychology | Psych
       common:
-        - Pharmacology
+        - Pharmacology | Pharm
         - Physiology
       some:
         - Pathology
         - Physiology and Pharmacology
         - Public Health
       few:
-        - Persian
+        - Persian | Farsi
         - Politics, Philosophy, and Economics | PPE
         - Portuguese
 
-  - ask: Name a pro football player with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a sport with a Western Mustangs men’s team.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs
     checked: 2026-12-24
-    last_names: true
     answers:
+      everyone:
+        - Basketball
+        - Football
+        - Ice Hockey | Hockey
       common:
-        - Andy Fantuz
+        - Rowing | Crew
+        - Rugby
+        - Soccer
+        - Swimming | Swim
+        - Volleyball
       some:
-        - Lirim Hajrullahu
-        - Tyrone Williams
-        - Vaughn Martin
+        - Baseball
+        - Cross Country | XC | Running
+        - Lacrosse
+        - Tennis
+        - Track & Field | Track | Athletics
+        - Cheerleading | Cheer
       few:
-        - Daryl Waud
-        - Don Getty | Donald Getty
-        - Jamie Taras
-        - Jeff Keeping
+        - Badminton
+        - Curling
+        - Golf
+        - Squash
+        - Ultimate | Ultimate Frisbee | Frisbee
+        - Wrestling
       hardly:
-        - Shane Bergman
-        - Duane Forde
-        - Gino Fracas
-        - David Lee
-        - Zack Medeiros
+        - Fencing
+        - Figure Skating
+        - Table Tennis | Ping Pong
+        - Water Polo

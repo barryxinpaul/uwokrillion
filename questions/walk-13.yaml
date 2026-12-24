@@ -3,25 +3,50 @@
 # How to write your own: docs/writing-questions.md
 placeholder: true
 questions:
-  - ask: Name a department or unit in Arts & Humanities.
-    source: https://www.uwo.ca/arts/about/departments.html
+  - ask: Name something you can study in Arts & Humanities.
+    source:
+      - https://www.uwo.ca/arts/about/departments.html
+      - https://www.westerncalendar.uwo.ca/Courses.cfm
     checked: 2026-12-24
-    ignore: [department, of]
     answers:
-      everyone:
-        - English & Writing Studies | English | Writing Studies | Writing
       common:
-        - Philosophy
-        - French Studies | French
+        - English | English Literature
+        - Philosophy | Phil
+        - French
+        - Spanish
       some:
-        - Visual Arts
-        - SASAH | School for Advanced Studies in the Arts & Humanities | School of Advanced Studies in Arts & Humanities
+        - Writing
+        - Film Studies | Film
+        - Linguistics
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Art History
+        - German
+        - Italian
+        - Japanese
       few:
-        - Classical Studies | Classics
-        - Languages, Cultures, and Linguistics | Languages and Cultures | Linguistics
+        - Studio Art | Art | Visual Arts | Visual Art
+        - Theatre Studies | Theater Studies | Theatre | Drama
+        - Classical Studies | Classics | Classic Studies
+        - Chinese | Mandarin
+        - Korean
+        - Arabic
+        - Latin
+        - Greek | Ancient Greek
       hardly:
-        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
-        - Centre for the Study of Theory and Criticism | Theory and Criticism
+        - Medieval Studies
+        - Russian
+        - Hindi
+        - Portuguese
+        - Persian | Farsi
+        - Hebrew
+        - Digital Humanities
+        - Creative Arts
+        - World Literatures and Cultures
+        - Museum and Curatorial Studies
+        - Comparative Literature and Culture
+        - SASAH | School for Advanced Studies in the Arts & Humanities
+        - Theory and Criticism | Centre for the Study of Theory and Criticism
+        - Languages, Cultures, and Linguistics | Languages
 
   - ask: Name a Western course subject that starts with A.
     hint: Go by the academic calendar.
@@ -29,15 +54,15 @@ questions:
     checked: 2026-12-24
     answers:
       everyone:
-        - Actuarial Science
+        - Actuarial Science | Act Sci | Actuarial
       common:
         - Anatomy and Cell Biology | Anatomy
-        - Anthropology
+        - Anthropology | Anthro
         - Applied Mathematics | Applied Math
         - Art History
-        - Astronomy
+        - Astronomy | Astro
       some:
-        - American Sign Language | ASL
+        - American Sign Language | ASL | Sign Language
         - American Studies
         - Arabic
         - Artificial Intelligence Systems Engineering
@@ -46,41 +71,39 @@ questions:
         - Analytics and Decision Sciences
         - Animal Ethics and Sustainability Leadership | Animal Ethics
 
-  - ask: Name a year Western played in the Vanier Cup, win or lose.
-    hint: It’s the national football championship.
-    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+  - ask: Name a campus building that starts with C.
+    hint: What people call it counts.
+    source: https://uwo.ca/about/visit/buildings.html
     checked: 2026-12-24
+    ignore: [building, hall, centre, center]
     answers:
+      everyone:
+        - Chemistry Building
       common:
-        - '2021 | 21'
-        - '2017 | 17'
-        - '2018 | 18'
+        - Amit Chakma Engineering Building | Amit Chakma | Chakma | Chakma Building | ACEB
       some:
-        - '2008 | 08'
-        - '1994 | 94'
-        - '1989 | 89'
+        - Clare Hall
+        - Cronyn Observatory | Hume Cronyn Observatory | Cronyn
       few:
-        - '1995 | 95'
-        - '1977 | 77'
-        - '1976 | 76'
-        - '1974 | 74'
-        - '1971 | 71'
+        - Claudette Mackay-Lassonde Pavilion | Claudette Mackay Lassonde
+        - Collip Medical Research Building | Collip
       hardly:
-        - '1979 | 79'
-        - '1982 | 82'
-        - '1985 | 85'
-        - '1986 | 86'
+        - Convergence Centre
+        - The Collider
+        - Clinical Skills Building | Dr. Don Rix Clinical Skills Learning Building
 
   - ask: Name a campus building that starts with W.
-    hint: Go by the start of its full official name.
+    hint: What people call it counts.
     source: https://uwo.ca/about/visit/buildings.html
     checked: 2026-12-24
     ignore: [building]
     answers:
       everyone:
-        - Western Student Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
+        - D.B. Weldon Library | Weldon | DB Weldon | WL
+        - Western Student Recreation Centre | Gym | Student Recreation Centre | Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
       common:
         - Western Alumni Stadium | Alumni Stadium
+        - Western Science Centre
       some:
         - Western Student Services Building | Student Services | WSSB
         - Western Interdisciplinary Research Building | WIRB

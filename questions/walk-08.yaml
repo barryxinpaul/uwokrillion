@@ -6,22 +6,22 @@ questions:
   - ask: Name an engineering program at Western.
     source: https://eng.uwo.ca/undergraduate/programs
     checked: 2026-12-24
-    ignore: [engineering]
+    ignore: [engineering, eng]
     answers:
       everyone:
-        - Mechanical Engineering
-        - Software Engineering
+        - Mechanical Engineering | Mech
+        - Software Engineering | Soft Eng
       common:
-        - Civil Engineering
-        - Electrical Engineering
+        - Civil Engineering | Civil and Environmental Engineering
+        - Electrical Engineering | Computer Engineering | Electrical and Computer Engineering
         - Chemical Engineering
       some:
-        - Mechatronic Systems Engineering | Mechatronics | Mechatronic
-        - Biomedical Engineering
+        - Mechatronic Systems Engineering | Mechatronics | Mechatronic | Mechatronics Engineering
+        - Biomedical Engineering | Biomed
       few:
         - Integrated Engineering
       hardly:
-        - Artificial Intelligence Systems Engineering | AI Engineering | AI Systems | Artificial Intelligence
+        - Artificial Intelligence Systems Engineering | AI Engineering | AI Systems | Artificial Intelligence | AI
 
   - ask: Name a sport with a Western Mustangs women’s team.
     source: https://en.wikipedia.org/wiki/Western_Mustangs
@@ -31,23 +31,24 @@ questions:
         - Basketball
         - Ice Hockey | Hockey
       common:
-        - Rowing
+        - Rowing | Crew
         - Rugby
         - Soccer
-        - Swimming
+        - Swimming | Swim
         - Volleyball
       some:
-        - Cross Country
+        - Cross Country | XC | Running
         - Lacrosse
         - Tennis
-        - Track & Field | Track
+        - Track & Field | Track | Athletics
+        - Cheerleading | Cheer
       few:
         - Badminton
         - Curling
         - Field Hockey
         - Golf
         - Squash
-        - Ultimate | Ultimate Frisbee
+        - Ultimate | Ultimate Frisbee | Frisbee
         - Wrestling
       hardly:
         - Fencing
@@ -56,29 +57,32 @@ questions:
         - Softball
         - Table Tennis | Ping Pong
 
-  - ask: Name a premier or party leader with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a campus building where you can buy food.
+    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
     checked: 2026-12-24
-    last_names: true
+    ignore: [building, library, centre, center]
     answers:
       everyone:
-        - Jagmeet Singh
+        - University Community Centre | UCC | University Community Center
       common:
-        - David Peterson
-        - John Robarts
+        - D.B. Weldon Library | Weldon | DB Weldon | WL
+        - Natural Sciences Centre | Nat Sci | NatSci | Natural Science Centre | Natural Sciences Center | NSC
+        - Richard Ivey Building | Business Building | Business School | Ivey | Ivey Building | Ivey School of Business | IVEY
       some:
-        - Tim Hudak
-        - Don Getty | Donald Getty
+        - Social Science Centre | Soc Sci | SocSci | Social Sciences Centre | Social Science Center | SSC
+        - Western Student Recreation Centre | Gym | Student Recreation Centre | Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
+        - Somerville House | Somerville
       few:
-        - Heather Stefanson
+        - Talbot College | Talbot | TC
+        - Josephine Spencer Niblett Faculty of Law Building | Law | Law Building | Law School | Faculty of Law | Josephine Spencer Niblett Building
+        - Alexander Charles Spencer Engineering Building | Spencer Engineering | Spencer Engineering Building | SEB
+        - North Campus Building | NCB
       hardly:
-        - Frank de Jong
-        - Paul McKeever
-        - Elizabeth Weir
+        - Middlesex College | Middlesex | MC
+        - Ronald D. Schmeichel Building for Entrepreneurship and Innovation | Schmeichel | Schmeichel Building | SEI
 
   - ask: Name a campus building that starts with S.
-    hint: Go by the start of its full official name.
+    hint: What people call it counts.
     source: https://uwo.ca/about/visit/buildings.html
     checked: 2026-12-24
     ignore: [building, centre, center, hall]
@@ -88,10 +92,15 @@ questions:
         - Saugeen-Maitland Hall | Saugeen
       common:
         - Somerville House | Somerville
+        - Alexander Charles Spencer Engineering Building | Spencer Engineering | Spencer Engineering Building | SEB
+        - Student Recreation Centre | Student Rec Centre | Student Rec
       some:
         - Stevenson Hall
         - Sydenham Hall
+        - Ronald D. Schmeichel Building for Entrepreneurship and Innovation | Schmeichel | Schmeichel Building | SEI
+        - Student Services | Western Student Services Building
       few:
+        - Siebens-Drake Medical Research Institute | Siebens
         - Support Services Building
         - St. James Building
       hardly:

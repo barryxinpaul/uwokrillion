@@ -9,9 +9,9 @@ questions:
     ignore: [hall, residence]
     answers:
       everyone:
-        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland
+        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland | Maitland
       common:
-        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd
+        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd | Syd
         - Delaware Hall | Del
         - Ontario Hall
       some:
@@ -20,10 +20,10 @@ questions:
         - Bayfield Hall
         - Clare Hall
       hardly:
-        - University Drive Residence
+        - University Drive Residence | UDR
 
-  - ask: Name a department in the Faculty of Social Science.
-    source: https://ssc.uwo.ca/departments.html
+  - ask: Name something you can study in Social Science.
+    source: https://ssc.uwo.ca/undergraduate/Programs/index.html
     checked: 2026-12-24
     ignore: [department, of]
     answers:
@@ -31,74 +31,69 @@ questions:
         - Psychology | Psych
         - Economics | Econ
       common:
-        - Political Science | Poli Sci | PoliSci
-        - DAN Management & Organizational Studies | DAN | MOS | BMOS | DAN Management
-      some:
+        - Political Science | Poli Sci | Politics | Poli
+        - Management and Organizational Studies | MOS | BMOS | DAN | DAN Management | Business | Management
         - History
-        - Sociology
-      few:
-        - Geography and Environment | Geography
-        - Anthropology
-      hardly:
-        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
-
-  - ask: Name a journalist or broadcaster with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
-    checked: 2026-12-24
-    last_names: true
-    answers:
-      common:
-        - Elliotte Friedman
-        - Morley Safer
+        - Sociology | Soc
       some:
-        - Heather Hiscox
-        - Dan Shulman
-        - Kevin Newman
-        - Carol Off
-      few:
-        - Jennifer Hedger
-        - Scott Russell
-        - Christine Simpson
-        - Paul Wells
-        - Steve Simmons
-        - Avis Favaro
-        - Andrea Canning
+        - Geography and Environment | Geography | Geo
+        - Anthropology | Anthro
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Indigenous Studies | First Nations Studies
+        - International Relations | IR
+        - Linguistics
+        - Neuroscience | Neuro | Neurosci
       hardly:
-        - Thalia Assuras
-        - Lisa Bowes
-        - Anthony Germain
-        - Kevin Quinn
-        - Greg Brady
-        - Wendy Metcalfe
-        - Rachel Sklar
+        - Politics, Philosophy, and Economics | PPE
+        - Transitional Justice
+        - Commercial Aviation Management | Aviation | Commercial Aviation
+        - Urban Development | Urban Planning
 
-  - ask: Name an OUA team nickname that isn’t the Mustangs.
+  - ask: Name a campus building that starts with T.
+    hint: What people call it counts.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [building, library, hall]
+    answers:
+      everyone:
+        - Allyn and Betty Taylor Library | Taylor | Taylor Library
+      common:
+        - Talbot College | Talbot | TC
+        - Thames Hall
+      some:
+        - Thompson Engineering Building | Thompson Engineering | TEB
+        - Thompson Recreation & Athletics Centre | Thompson Arena | TRAC
+      few:
+        - TD Stadium | Western Alumni Stadium
+      hardly:
+        - The Collider | Collider
+
+  - ask: Name another OUA team’s nickname, like “Mustangs”.
     hint: The OUA is Ontario’s university sports league.
     source: https://en.wikipedia.org/wiki/Ontario_University_Athletics
     checked: 2026-12-24
     answers:
       everyone:
-        - Varsity Blues | Blues
-        - Gaels
+        - Varsity Blues | Blues | Varsity | Varsity Blue
+        - Gaels | Gael
       common:
-        - Marauders
-        - Golden Hawks | Hawks
-        - Warriors
+        - Marauders | Marauder
+        - Golden Hawks | Hawks | Golden Hawk | Hawk
+        - Warriors | Warrior
       some:
-        - Gee-Gees | GeeGees
-        - Gryphons
-        - Badgers
-        - Ravens
-        - Lancers
-        - Lions | York Lions
+        - Gee-Gees | GeeGees | Gee Gee
+        - Gryphons | Gryphon
+        - Badgers | Badger
+        - Ravens | Raven
+        - Lancers | Lancer
+        - Lions | York Lions | Lion
       few:
         - Bold
-        - Thunderwolves
-        - Ridgebacks
+        - Thunderwolves | Thunderwolf
+        - Ridgebacks | Ridgeback
         - Excalibur
       hardly:
-        - Lakers
-        - Voyageurs
-        - Thunderbirds
-        - Paladins
+        - Lakers | Laker
+        - Voyageurs | Voyageur
+        - Thunderbirds | Thunderbird
+        - Paladins | Paladin

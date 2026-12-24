@@ -2,7 +2,7 @@
 import { MAX_ANSWER_LENGTH } from "./config.ts";
 import { buildIndex, match, normalize, type Index, type Prompt } from "./match.ts";
 import type { Walk } from "./questions.ts";
-import { blend, MIN_PLAYERS, route, steps } from "./scoring.ts";
+import { blend, levelOf, MIN_PLAYERS, steps } from "./scoring.ts";
 import type { Count } from "./store.ts";
 
 export type Hit = {
@@ -21,7 +21,9 @@ export type Reply =
   | { result: "close"; name: string }
   | { result: "again"; name: string }
   | { result: "vague" }
-  | { result: "miss" };
+  | { result: "number" } // only a number can be right here
+  /** examples come with the last try: an easy one and a rare one */
+  | { result: "miss"; examples?: string[] };
 
 const indexes = new WeakMap<Prompt, Index>();
 const indexFor = (p: Prompt) => {
@@ -29,9 +31,12 @@ const indexFor = (p: Prompt) => {
   return indexes.get(p)!;
 };
 
+export const isNumeric = (p: Prompt) => p.answers.every((a) => /^\d+$/.test(a.name));
+
 export type Judged = Exclude<Reply, Hit> | { result: "hit"; id: string; name: string; guess: number };
 
 export function judge(prompt: Prompt, text: string, used: string[]): Judged {
+  if (isNumeric(prompt) && !/\d/.test(text)) return { result: "number" };
   const m = match(indexFor(prompt), text.slice(0, MAX_ANSWER_LENGTH));
   if (m.kind === "miss" || m.kind === "vague") return { result: m.kind };
   const { id, name, guess } = m.answer;
@@ -51,7 +56,7 @@ export function score(name: string, guess: number, count: Count | null, past: bo
     result: "hit",
     name,
     steps: s,
-    route: route(s),
+    route: levelOf(s).route,
     inHundred: Math.max(1, Math.round(inHundred)),
     basis: past && enough ? "mixed" : "guess",
     ...(enough ? { players: count } : {}),
@@ -68,4 +73,10 @@ export function rarest(prompt: Prompt, howMany = 4): string[] {
     .sort((a, b) => a.guess - b.guess)
     .slice(0, howMany)
     .map((a) => a.name);
+}
+
+/** What to show someone who ran out of tries. */
+export function examples(prompt: Prompt): string[] {
+  const byGuess = [...prompt.answers].sort((a, b) => b.guess - a.guess);
+  return [byGuess[0].name, byGuess.at(-1)!.name];
 }

@@ -1,6 +1,6 @@
 # Up the Hill (working title)
 
-A daily guessing game about Western University in London, Ontario. Four questions a day, the same for everyone. The rarer your answer, the further Gus the goose walks up the hill to University College.
+A daily guessing game about Western University and London, Ontario. Four questions a day, the same for everyone. The rarer your answer, the further Gus the goose walks up the hill to University College.
 
 ![The first screen on a phone](docs/phone.png)
 

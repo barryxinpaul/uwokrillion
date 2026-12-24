@@ -6,7 +6,7 @@ import { GAME } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: `${GAME.name}: a daily walk to University College`,
-  description: "Four questions about Western a day. The rarer your answer, the further you walk.",
+  description: "Four questions a day about Western and London. The rarer your answer, the further you walk.",
 };
 export const viewport: Viewport = {
   width: "device-width",

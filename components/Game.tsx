@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { GAME, MAX_ANSWER_LENGTH, MAX_STEPS, STOPS, TRIES } from "@/lib/config";
+import { FREE_MISSES, GAME, MAX_ANSWER_LENGTH, MAX_STEPS, STEPS_PER_STOP, STOPS, TRIES } from "@/lib/config";
 import { streak } from "@/lib/day";
 import type { Reply } from "@/lib/game";
 import { dailyDays, finished, keep, load, saveId, total, type Progress, type Stop } from "@/lib/save";
-import { place } from "@/lib/scoring";
+import { place } from "@/lib/hill";
+import { LEVELS, levelOf } from "@/lib/scoring";
 import { bars, shareText } from "@/lib/share";
 import Help from "./Help";
 import Scene from "./Scene";
@@ -19,11 +20,11 @@ type Walk = {
   todayDay: string;
   rerun: boolean;
   placeholder: boolean;
-  prompts: { ask: string; hint?: string }[];
+  prompts: { ask: string; hint?: string; numeric: boolean }[];
   now: number;
   next: number;
 };
-type Reveal = { total: number; rarest: string[]; source: string }[];
+type Reveal = { total: number; rarest: string[]; source: string[] }[];
 
 /** Keeps the page the height you can actually see, so an iPhone keyboard doesn't cover the answer box. */
 function useViewport() {
@@ -52,10 +53,29 @@ function Countdown({ until, skew, onZero }: { until: number; skew: number; onZer
   return <>Next walk in <time>{Math.floor(s / 3600)}:{two(Math.floor(s / 60) % 60)}:{two(s % 60)}</time></>;
 }
 
+/** The whole scale, with this answer's level marked, so the points explain themselves. */
+function Ladder({ steps }: { steps: number }) {
+  const mine = levelOf(steps);
+  return (
+    <table className="ladder">
+      <tbody>
+        <tr>
+          <th scope="row">People in 100</th>
+          {LEVELS.map((l) => <td key={l.key} aria-current={l === mine || undefined}>{l.inHundred}</td>)}
+        </tr>
+        <tr>
+          <th scope="row">Steps</th>
+          {LEVELS.map((l) => <td key={l.key} aria-current={l === mine || undefined}>{l.steps}</td>)}
+        </tr>
+      </tbody>
+    </table>
+  );
+}
+
 function rarity(s: NonNullable<Stop>, today: boolean): string {
   if (s.basis === "mixed" && s.players)
     return `About ${s.inHundred} in 100 say this, going by ${s.players.total} players and our own guess.`;
-  const guess = `Our guess: ${s.inHundred} in 100 people would say this.`;
+  const guess = `We guess ${s.inHundred} in 100 people would say it.`;
   return s.players ? `${guess} ${today ? "So far, " : ""}${s.players.same} of ${s.players.total} players did.` : guess;
 }
 
@@ -69,6 +89,8 @@ export default function Game({ which }: { which: string | null }) {
   const [note, setNote] = useState<string | null>(null);
   const [close, setClose] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  /** Why the last stop has no answer. A skip can be taken back. */
+  const [blank, setBlank] = useState<{ skipped: number } | { examples: string[] } | null>(null);
   const [help, setHelp] = useState(false);
   const [reveal, setReveal] = useState<Reveal | null>(null);
   const [shared, setShared] = useState<string | null>(null);
@@ -129,7 +151,8 @@ export default function Game({ which }: { which: string | null }) {
     setProgress(p);
     if (walk!.n !== "warmup") keep(saveId(walk!.n, practice), p);
   }
-  function settle(s: Stop) {
+  function settle(s: Stop, why: typeof blank = null) {
+    setBlank(why);
     save({ ...progress!, stops: [...stops, s], missed: 0 });
     setText("");
     setNote(null);
@@ -137,15 +160,24 @@ export default function Game({ which }: { which: string | null }) {
     setView("told");
   }
 
+  function unskip() {
+    if (!blank || !("skipped" in blank)) return;
+    save({ ...progress!, stops: stops.slice(0, -1), missed: blank.skipped });
+    setBlank(null);
+    setView("ask");
+  }
+
   async function answer(guess: string) {
     if (busy || !guess.trim()) return;
     setBusy(true);
     setNote(null);
+    const missed = progress!.missed + 1;
+    const lastTry = missed >= TRIES + FREE_MISSES;
     try {
       const res = await fetch("/api/answer", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ n: walk!.n, stop, text: guess, used: stops.flatMap((s) => (s ? [s.name] : [])) }),
+        body: JSON.stringify({ n: walk!.n, stop, text: guess, used: stops.flatMap((s) => (s ? [s.name] : [])), last: lastTry }),
       });
       if (!res.ok) {
         setNote((await res.json().catch(() => null))?.error ?? "Something went wrong. That didn’t use a try.");
@@ -159,12 +191,17 @@ export default function Game({ which }: { which: string | null }) {
       } else if (r.result === "close") setClose(r.name);
       else if (r.result === "again") setNote(`You already used ${r.name} today. That didn’t use a try.`);
       else if (r.result === "vague") setNote("That fits more than one answer. Add a word. That didn’t use a try.");
+      else if (r.result === "number") setNote("This one needs a number. That didn’t use a try.");
       else {
-        const missed = progress!.missed + 1;
-        if (missed >= TRIES) settle(null);
+        if (lastTry) settle(null, { examples: r.examples ?? [] });
         else {
           save({ ...progress!, missed });
-          setNote(`“${guess.trim()}” isn’t on my list. ${TRIES - missed === 1 ? "One try" : `${TRIES - missed} tries`} left.`);
+          const left = TRIES + FREE_MISSES - missed;
+          setNote(
+            missed <= FREE_MISSES
+              ? `“${guess.trim()}” isn’t on our list. Try another, that one was free.`
+              : `“${guess.trim()}” isn’t on our list. ${left === 1 ? "One try" : `${left} tries`} left.`,
+          );
           input.current?.select();
         }
       }
@@ -203,13 +240,13 @@ export default function Game({ which }: { which: string | null }) {
 
   return (
     <main className={`game ${view}`}>
-      {walk?.placeholder && <p className="banner">Test version. These questions are placeholders.</p>}
+      {process.env.NODE_ENV === "development" && walk?.placeholder && <p className="banner">Test version. These questions are placeholders.</p>}
       <Scene steps={steps} />
       {view === "intro" && (
         <>
           <header className="title"><Wordmark /></header>
           <section className="panel">
-            <p className="lead">Four questions about Western. The rarer your answer, the further {GAME.goose} the goose walks.</p>
+            <p className="lead">Four questions about Western and London. The rarer your answer, the further {GAME.goose} the goose walks.</p>
             <button className="button" disabled={!walk} onClick={() => setView("ask")}>
               {walk ? "Start walking" : "Waking the goose"}
             </button>
@@ -226,7 +263,7 @@ export default function Game({ which }: { which: string | null }) {
       {walk && (view === "ask" || view === "told") && (
         <section className="panel">
           <p className="where">
-            <span>Question {stop + 1} of {STOPS}{practice && (walk.n === "warmup" ? ", warm-up" : `, practice no. ${walk.n}`)}</span>
+            <span>Question {stop + 1} of {STOPS} · {steps}/{MAX_STEPS} steps{practice && (walk.n === "warmup" ? " · Warm-up" : ` · No. ${walk.n}`)}</span>
             <button className="link" onClick={() => setHelp(true)}>How it works</button>
           </p>
           <h2>{walk.prompts[stop].ask}</h2>
@@ -250,28 +287,35 @@ export default function Game({ which }: { which: string | null }) {
                     onChange={(e) => setText(e.target.value)}
                     maxLength={MAX_ANSWER_LENGTH}
                     aria-label="Your answer"
-                    placeholder="Go for the odd one"
+                    placeholder={walk.prompts[stop].numeric ? "A number" : "Go for the odd one"}
                     autoComplete="off"
                     autoCorrect="off"
                     spellCheck={false}
                     enterKeyHint="go"
+                    inputMode={walk.prompts[stop].numeric ? "numeric" : "text"}
                   />
                   <button className="button" disabled={busy || !text.trim()}>Go</button>
                 </form>
               )}
-              {!close && <button className="link skip" disabled={busy} onClick={() => settle(null)}>Skip for 0 steps</button>}
+              {!close && <button className="link skip" disabled={busy} onClick={() => settle(null, { skipped: progress!.missed })}>Skip for 0 steps</button>}
             </>
           ) : (
             <div aria-live="polite">
               {last ? (
                 <>
-                  <p className="result"><b>+{last.steps}</b> <span>{last.route}</span></p>
+                  <p className="result"><b>+{last.steps}</b> <span>of {STEPS_PER_STOP}. {last.route}.</span></p>
                   <p className="said"><strong>{last.name}.</strong> {rarity(last, walk.today)}</p>
+                  <Ladder steps={last.steps} />
                 </>
               ) : (
                 <>
-                  <p className="result"><b>+0</b> <span>Stood still</span></p>
-                  <p className="said">{GAME.goose} waited here. On to the next one.</p>
+                  <p className="result"><b>+0</b> <span>of {STEPS_PER_STOP}. {GAME.goose} stayed put.</span></p>
+                  {blank && "examples" in blank && blank.examples.length > 1 && (
+                    <p className="said">You could have said <strong>{blank.examples[0]}</strong>. Hardly anyone would say <strong>{blank.examples[1]}</strong>.</p>
+                  )}
+                  {blank && "skipped" in blank && (
+                    <p className="said">You skipped this one. <button className="link" onClick={unskip}>Go back and answer</button></p>
+                  )}
                 </>
               )}
               <button ref={next} className="button wide" onClick={() => setView(finished(progress!) ? "end" : "ask")}>
@@ -314,7 +358,9 @@ export default function Game({ which }: { which: string | null }) {
                 {reveal?.[i] && (
                   <p className="fine">
                     Rare ones: {reveal[i].rarest.filter((r) => r !== stops[i]?.name).slice(0, 3).join("; ")}.{" "}
-                    <a href={reveal[i].source} target="_blank" rel="noreferrer">Source</a>
+                    {reveal[i].source.map((s, j) => (
+                      <span key={s}>{j > 0 && ", "}<a href={s} target="_blank" rel="noreferrer">{j ? `source ${j + 1}` : "Source"}</a></span>
+                    ))}
                   </p>
                 )}
               </li>

@@ -9,9 +9,9 @@ questions:
     ignore: [hall, residence]
     answers:
       everyone:
-        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland
+        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland | Maitland
       common:
-        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd
+        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd | Syd
         - Delaware Hall | Del
         - Ontario Hall
         - Perth Hall
@@ -25,7 +25,7 @@ questions:
         - Lambton Hall
       hardly:
         - Alumni House
-        - University Drive Residence
+        - University Drive Residence | UDR
 
   - ask: Name a subject you can take a course in at Western.
     hint: Go by the academic calendar.
@@ -35,95 +35,95 @@ questions:
       everyone:
         - Biology | Bio
         - Chemistry | Chem
-        - Computer Science | Comp Sci | CS
+        - Computer Science | Comp Sci | CS | Compsci | Computing
         - Economics | Econ
         - Mathematics | Math
         - Psychology | Psych
       common:
-        - Actuarial Science
-        - Business Administration | Business
+        - Actuarial Science | Act Sci | Actuarial
+        - Business Administration | Business | HBA | Commerce | Business Admin
         - Calculus | Calc
-        - English
+        - English | English Literature
         - French
-        - Health Sciences | Health Sci
+        - Health Sciences | Health Sci | Health | Health Science | Health Studies
         - History
-        - Kinesiology | Kin
-        - Management and Organizational Studies | MOS | BMOS
-        - Medical Sciences | Med Sci
+        - Kinesiology | Kin | Kines
+        - Management and Organizational Studies | MOS | BMOS | Management
+        - Medical Sciences | Med Sci | Med Sciences | Medical Science
         - Music
-        - Philosophy
+        - Philosophy | Phil
         - Physics
-        - Political Science | Poli Sci
-        - Sociology
+        - Political Science | Poli Sci | Politics | Poli
+        - Sociology | Soc
         - Spanish
-        - Statistical Sciences | Statistics | Stats
+        - Statistical Sciences | Statistics | Stats | Statistical Science
       some:
         - Anatomy and Cell Biology | Anatomy
-        - Anthropology
+        - Anthropology | Anthro
         - Applied Mathematics | Applied Math
         - Art History
-        - Astronomy
+        - Astronomy | Astro
         - Biochemistry | Biochem
-        - Chemical and Biochemical Engineering | Chemical Engineering
-        - Civil and Environmental Engineering | Civil Engineering
+        - Chemical and Biochemical Engineering | Chemical Engineering | Chem Eng
+        - Civil and Environmental Engineering | Civil Engineering | Civil Eng | Civil | Environmental Engineering
         - Data Science
-        - Earth Sciences | Earth Science
-        - Education
-        - Electrical and Computer Engineering | Electrical Engineering
-        - Engineering Science
-        - Environmental Science
-        - Epidemiology
+        - Earth Sciences | Earth Science | Geology
+        - Education | Teaching
+        - Electrical and Computer Engineering | Electrical Engineering | Electrical | Computer Engineering | Elec Eng
+        - Engineering Science | Engineering
+        - Environmental Science | Enviro Sci | Env Sci | Environmental Studies
+        - Epidemiology | Epi
         - Film Studies | Film
-        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies
-        - Geography and Environment | Geography
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Geography and Environment | Geography | Geo
         - German
-        - Indigenous Studies
+        - Indigenous Studies | First Nations Studies
         - International Relations | IR
         - Italian
         - Japanese
         - Law
         - Linguistics
-        - Mechanical and Materials Engineering | Mechanical Engineering
-        - Mechatronic Systems Engineering | Mechatronics
-        - Media and Communication Studies | Media Studies
-        - Medicine
-        - Microbiology and Immunology | Microbiology
-        - Neuroscience | Neuro
-        - Nursing
-        - Pharmacology
+        - Mechanical and Materials Engineering | Mechanical Engineering | Mech Eng | Mechanical
+        - Mechatronic Systems Engineering | Mechatronics | Mechatronic | Mechatronic Engineering
+        - Media and Communication Studies | Media Studies | Media | Communications | Communication Studies | Media and Communications
+        - Medicine | Med
+        - Microbiology and Immunology | Microbiology | Immunology
+        - Neuroscience | Neuro | Neurosci
+        - Nursing | Nurse
+        - Pharmacology | Pharm
         - Physiology
-        - Software Engineering
+        - Software Engineering | Software | Soft Eng
         - Writing
       few:
-        - American Sign Language | ASL
+        - American Sign Language | ASL | Sign Language
         - American Studies
         - Arabic
         - Artificial Intelligence Systems Engineering
         - Arts and Humanities
         - Biomedical Engineering
         - Biostatistics
-        - Chinese
-        - Classical Studies | Classics
+        - Chinese | Mandarin
+        - Classical Studies | Classics | Classic Studies
         - Dance
         - Dentistry
         - Disability Studies
         - Epidemiology and Biostatistics
-        - Financial Modelling
-        - Foods and Nutrition | Nutrition
-        - Greek
+        - Financial Modelling | Financial Modeling | Finance
+        - Foods and Nutrition | Nutrition | Food and Nutrition | Food Science
+        - Greek | Ancient Greek
         - History of Science
-        - Integrated Science
+        - Integrated Science | WISc | Western Integrated Science
         - Korean
         - Latin
-        - Medical Biophysics
+        - Medical Biophysics | Biophysics
         - Pathology
         - Physiology and Pharmacology
         - Public Health
-        - Religious Studies
+        - Religious Studies | Religion
         - Social Science
         - Social Work
-        - Studio Art
-        - Theatre Studies | Theater Studies
+        - Studio Art | Art | Visual Arts | Visual Art
+        - Theatre Studies | Theater Studies | Theatre | Drama
       hardly:
         - Analytics and Decision Sciences
         - Animal Ethics and Sustainability Leadership | Animal Ethics
@@ -133,7 +133,7 @@ questions:
         - Communication Sciences and Disorders
         - Comparative Literature and Culture
         - Creative Arts
-        - Digital Communication
+        - Digital Communication | Digital Communications
         - Digital Humanities
         - East Asia Studies | East Asian Studies
         - Engineering Leadership and Innovation
@@ -147,7 +147,7 @@ questions:
         - Human Rights Studies | Human Rights
         - Humanities
         - Integrated Engineering
-        - Intercultural Communications
+        - Intercultural Communications | Intercultural Communication
         - Interdisciplinary Studies
         - Islamic Studies
         - Italian Studies
@@ -158,13 +158,13 @@ questions:
         - Museum and Curatorial Studies
         - Numerical and Mathematical Methods
         - One Health
-        - Persian
+        - Persian | Farsi
         - Politics, Philosophy, and Economics | PPE
         - Portuguese
         - Rehabilitation Sciences | Rehab Sciences
         - Russian
         - Scholars Electives
-        - Social Justice and Peace Studies
+        - Social Justice and Peace Studies | Social Justice | SJPS
         - Speech
         - Thanatology
         - The New Liberal Arts
@@ -172,40 +172,97 @@ questions:
         - Transitional Justice
         - World Literatures and Cultures
 
-  - ask: Name an actor with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a London neighbourhood, or a community next door.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
     checked: 2026-12-24
-    last_names: true
     answers:
       everyone:
-        - Simu Liu
+        - Masonville
       common:
-        - Alan Thicke
+        - Downtown London | Downtown
+        - Old East Village | Old East | OEV
+        - Byron
+        - Hyde Park
       some:
-        - Kelly Rowan
+        - Wortley Village | Wortley | Old South
+        - White Oaks | White Oak
+        - Broughdale
+        - Westmount
+        - Oakridge | Oakridge Acres | Oakridge Park
+        - Old North
       few:
-        - Al Waxman
-        - Steve Byers
+        - Lambeth
+        - Sherwood Forest
+        - Stoneybrook
+        - SoHo
+        - Woodfield
+        - Blackfriars
+        - Fox Hollow
+        - Pond Mills
+        - East London
+        - University Heights
+        - Medway Heights | Medway Valley | Medway
+        - Midtown
+        - Hamilton Road
+        - London South | South London
+        - London West | West London
+        - Arva
+        - Dorchester
+        - Komoka
       hardly:
-        - Nancy Dolman
-        - Alexander Knox
-        - Juggan Kazim
+        - White Hills | Whitehills
+        - Uplands
+        - Northdale
+        - Huron Heights
+        - Orchard Park
+        - Southcrest Estates | Southcrest
+        - Berkshire Village
+        - Kensal Park
+        - Cleardale
+        - Manor Park
+        - Glendale
+        - Southdale
+        - Lockwood Park
+        - Oxford Park
+        - Glen Cairn | Glen Cairn Woods
+        - Wilton Grove
+        - Summerside
+        - Glanworth
+        - Petersville
+        - Kensington
+        - Carling
+        - Piccadilly | Piccadilly/Adelaide
+        - KeVa
+        - Chelsea Green
+        - Fairmont
+        - River Run
+        - Pottersburg
+        - Nelson Park
+        - Trafalgar Heights
+        - Nilestown
 
-  - ask: Name a year Western won the Vanier Cup.
-    hint: It’s the national football championship.
-    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+  - ask: Name a park, garden or natural area in London.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
     checked: 2026-12-24
+    ignore: [park]
     answers:
+      everyone:
+        - Victoria Park
       common:
-        - '2021 | 21'
-        - '2017 | 17'
+        - Gibbons Park
+        - Springbank Park
+        - Harris Park
       some:
-        - '1989 | 89'
-        - '1994 | 94'
+        - Storybook Gardens
+        - Fanshawe Conservation Area | Fanshawe Lake | Fanshawe | Fanshawe Park
+        - Thames Valley Parkway | TVP
+        - Medway Valley Heritage Forest | Medway Valley | Medway Creek
       few:
-        - '1977 | 77'
-        - '1976 | 76'
+        - Westminster Ponds
+        - Sifton Bog
+        - White Oaks Park
+        - Labatt Park | Labatt Memorial Park
       hardly:
-        - '1974 | 74'
-        - '1971 | 71'
+        - Remembrance Gardens
+        - Fanshawe Pioneer Village | Pioneer Village
+        - Lawson Site

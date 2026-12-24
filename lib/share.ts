@@ -1,5 +1,5 @@
 import { GAME, MAX_STEPS } from "./config.ts";
-import { place } from "./scoring.ts";
+import { place } from "./hill.ts";
 
 const BARS = "▁▂▃▄▅▆▇█";
 

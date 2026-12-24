@@ -3,7 +3,7 @@ export type Prompt = {
   id: string;
   ask: string;
   hint?: string;
-  source: string;
+  source: string[];
   checked: string;
   ignore: string[];
   lastNames: boolean;

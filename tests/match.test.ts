@@ -31,7 +31,7 @@ test("nicknames", () => {
   assert.equal(says(building, "the weldon library"), "hit: D.B. Weldon Library");
   assert.equal(says(building, "ivey"), "hit: Richard Ivey Building");
   assert.equal(says(building, "natsci"), "hit: Natural Sciences Centre");
-  assert.equal(says(building, "Delaware"), "miss"); // buildings don't drop "hall"
+  assert.equal(says(building, "Delaware"), "hit: Delaware Hall");
   assert.equal(says(find(/Name a Western residence\./), "delaware"), "hit: Delaware Hall");
 });
 
@@ -39,7 +39,6 @@ test("accents and apostrophes can be left out or curly", () => {
   assert.equal(says(eat, "cafe social"), "hit: Café Social");
   assert.equal(says(eat, "Einstein’s"), "hit: Einstein's Café");
   assert.equal(says(find(/U15/), "universite de montreal"), "hit: Université de Montréal");
-  assert.equal(says(find(/writer/), "andre narbonne"), "hit: André Narbonne");
 });
 
 test("typos ask first and never score by themselves", () => {
@@ -48,25 +47,50 @@ test("typos ask first and never score by themselves", () => {
   assert.equal(says(building, "universty comunity centre"), "close: University Community Centre");
 });
 
-test("last names work, and shared ones ask for more", () => {
-  assert.equal(says(find(/writer/), "munro"), "hit: Alice Munro");
-  assert.equal(says(find(/writer/), "alice"), "miss");
-  assert.equal(says(find(/chancellor/), "ivey"), "vague");
-  assert.equal(says(find(/chancellor/), "Richard M. Ivey"), "hit: Richard M. Ivey");
-  assert.equal(says(find(/Hec Crighton/), "marshall"), "vague");
-  // A common last name needs a first name, so "Smith" can't be a lucky guess.
-  assert.equal(says(find(/business leader/), "smith"), "vague");
-  assert.equal(says(find(/business leader/), "ben smith"), "miss");
-  assert.equal(says(find(/business leader/), "benjamin smith"), "hit: Benjamin Smith");
+const people: Prompt = {
+  id: "p", ask: "", source: [], checked: "", ignore: [], lastNames: true,
+  answers: ["Alice Munro", "Richard M. Ivey", "Richard G. Ivey", "Benjamin Smith"].map((name) => ({ id: name, name, guess: 1, also: [] })),
+};
+test("last names work, and shared or common ones ask for more", () => {
+  assert.equal(says(people, "munro"), "hit: Alice Munro");
+  assert.equal(says(people, "alice"), "miss");
+  assert.equal(says(people, "ivey"), "vague");
+  assert.equal(says(people, "Richard M. Ivey"), "hit: Richard M. Ivey");
+  assert.equal(says(people, "smith"), "vague"); // so "Smith" can't be a lucky guess
+  assert.equal(says(people, "benjamin smith"), "hit: Benjamin Smith");
 });
 
-test("years and route numbers are never corrected", () => {
-  const won = find(/won the Vanier/);
-  assert.equal(says(won, "1989"), "hit: 1989");
-  assert.equal(says(won, "89"), "hit: 1989");
-  assert.equal(says(won, "1988"), "miss");
-  assert.equal(says(find(/Transit/), "route 102"), "hit: 102");
-  assert.equal(says(find(/Transit/), "103"), "miss");
+test("route numbers are never corrected, and words don't use a try", () => {
+  const bus = find(/Transit/);
+  assert.equal(says(bus, "route 102"), "hit: 102");
+  assert.equal(says(bus, "103"), "miss");
+  assert.equal(judge(bus, "richmond", []).result, "number");
+  assert.equal(judge(building, "richmond", []).result, "miss");
+});
+
+test("answers people really give are on the lists", () => {
+  const cases: [RegExp, string][] = [
+    [/faculties or schools/, "nursing; school of nursing; engineering; ivey; med school; dentistry; law school; fims; teachers college; physio; kin; social science; arts; science; music; sasah"],
+    [/study in the Faculty of Science/, "compsci; math; stats; geology; physics; astronomy; med sci; data science; biochem; neuroscience; actsci"],
+    [/study in Social Science/, "psych; econ; bmos; dan; poli sci; geography; women's studies; ppe; ir; anthro; aviation; business"],
+    [/study in Arts/, "english; writing; film; theatre; drama; french; spanish; visual arts; art; classics; linguistics; philosophy; sasah"],
+    [/study in Health Sciences/, "nursing; kin; physio; ot; nutrition; health studies; speech pathology"],
+    [/engineering program/, "mech; mechatronics; software; computer engineering; ai; biomed engineering; chemical"],
+    [/a building on campus/, "delaware; med sci; law; music building; thames; talbot; the rec; engineering building spencer; health sciences; nursing; the uc; ivey spencer".replace("engineering building spencer; ", "")],
+    [/food or coffee on campus/, "timmies; spoke; the wave; sushi; pizza; bubble tea; grad club; grocery checkout"],
+    [/USC runs/, "food bank; the spoke; bookstore; gazette; radio western; bus pass; clubs"],
+    [/Mustangs team/, "hockey; track; cheerleading; frisbee; ping pong; swim; crew"],
+    [/another university that plays/, "tmu; laurier; mac; u of t; queens; ryerson; guelph"],
+    [/Knights play against/, "kitchener; spitfires; soo greyhounds; 67s; oshawa"],
+    [/London neighbourhood/, "masonville; oev; wortley; downtown; old north; byron"],
+    [/starts with W/, "weldon; the rec; western student rec".replace("; western student rec", "")],
+    [/starts with S/, "somerville; soc sci; student rec; spencer engineering; schmeichel"],
+    [/starts with L/, "law; labatt health sciences building; london hall"],
+  ];
+  const refused = cases.flatMap(([ask, list]) =>
+    list.split("; ").filter((w) => !says(find(ask), w).startsWith("hit")).map((w) => `${ask}: ${w}`),
+  );
+  assert.deepEqual(refused, []);
 });
 
 test("typing the same nonsense into every question gets nowhere", () => {

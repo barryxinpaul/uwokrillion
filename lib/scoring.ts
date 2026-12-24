@@ -1,34 +1,34 @@
 import { STEPS_PER_STOP } from "./config.ts";
 
 /**
- * The five guesses a question writer can make about an answer, and how many
- * people in 100 we take that to mean. These are guesses, and the game says so.
+ * Five levels. People in 100 who'd give the answer, what it's worth, and its name.
+ * Players see this whole table under every result, so a score is never a mystery.
  */
-export const GUESSES = {
-  everyone: 40,
-  common: 20,
-  some: 8,
-  few: 3,
-  hardly: 1,
-} as const;
-export type Guess = keyof typeof GUESSES;
+export const LEVELS = [
+  { key: "everyone", inHundred: 40, steps: 10, route: "Main road" },
+  { key: "common", inHundred: 20, steps: 30, route: "Side path" },
+  { key: "some", inHundred: 8, steps: 50, route: "Forest trail" },
+  { key: "few", inHundred: 3, steps: 75, route: "Shortcut" },
+  { key: "hardly", inHundred: 1, steps: STEPS_PER_STOP, route: "Secret stairs" },
+] as const;
+export type Guess = (typeof LEVELS)[number]["key"];
+export const GUESSES = Object.fromEntries(LEVELS.map((l) => [l.key, l.inHundred])) as Record<Guess, number>;
 
-const FLOOR = 10; // any right answer moves you
-const TOP = 60; // said by 60 in 100 or more: the floor
-
-/** People in 100 who'd say it, to steps. 1 in 100 or rarer is 100 steps; 60 or more is 10. */
+/** People in 100 to steps. The levels are exact, and real counts land between them. */
 export function steps(inHundred: number): number {
-  const p = Math.min(TOP, Math.max(1, inHundred));
-  const raw = (Math.log(TOP / p) / Math.log(TOP)) * STEPS_PER_STOP;
-  return Math.max(FLOOR, Math.round(raw));
+  if (inHundred >= LEVELS[0].inHundred) return LEVELS[0].steps; // any right answer moves you
+  for (let i = 1; i < LEVELS.length; i++) {
+    const [a, b] = [LEVELS[i - 1], LEVELS[i]];
+    if (inHundred < b.inHundred) continue;
+    const k = Math.log(a.inHundred / inHundred) / Math.log(a.inHundred / b.inHundred);
+    return Math.round(a.steps + (b.steps - a.steps) * k);
+  }
+  return STEPS_PER_STOP;
 }
 
-export function route(s: number): string {
-  if (s >= 85) return "Secret stairs";
-  if (s >= 60) return "Shortcut";
-  if (s >= 25) return "Side path";
-  return "Main road";
-}
+/** The nearest level to a score. */
+export const levelOf = (s: number) =>
+  LEVELS.reduce((best, l) => (Math.abs(l.steps - s) < Math.abs(best.steps - s) ? l : best));
 
 /** How many players' worth of weight our guess gets against real answers. */
 export const GUESS_WEIGHT = 40;
@@ -40,14 +40,3 @@ export function blend(guess: number, same: number, total: number): number {
   if (total < MIN_PLAYERS) return guess;
   return (100 * (same + (guess / 100) * GUESS_WEIGHT)) / (total + GUESS_WEIGHT);
 }
-
-const PLACES: [number, string][] = [
-  [380, "the top of the tower"],
-  [330, "the tower door"],
-  [260, "the front lawn"],
-  [190, "the bench"],
-  [120, "the bottom of the hill"],
-  [60, "the bridge"],
-  [0, "the river"],
-];
-export const place = (total: number) => PLACES.find(([min]) => total >= min)![1];

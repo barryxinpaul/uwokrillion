@@ -9,25 +9,27 @@ questions:
     checked: 2026-12-24
     answers:
       everyone:
-        - Management and Organizational Studies | MOS | BMOS
+        - Management and Organizational Studies | MOS | BMOS | Management
         - Mathematics | Math
-        - Medical Sciences | Med Sci
+        - Medical Sciences | Med Sci | Med Sciences | Medical Science
         - Music
       common:
-        - Mechanical and Materials Engineering | Mechanical Engineering
-        - Mechatronic Systems Engineering | Mechatronics
-        - Media and Communication Studies | Media Studies
-        - Medicine
-        - Microbiology and Immunology | Microbiology
+        - Mechanical and Materials Engineering | Mechanical Engineering | Mech Eng | Mechanical
+        - Mechatronic Systems Engineering | Mechatronics | Mechatronic | Mechatronic Engineering
+        - Media and Communication Studies | Media Studies | Media | Communications | Communication Studies | Media and Communications
+        - Medicine | Med
+        - Microbiology and Immunology | Microbiology | Immunology
       some:
-        - Medical Biophysics
+        - Medical Biophysics | Biophysics
       few:
         - Medical Bioinformatics
         - Medieval Studies
         - Museum and Curatorial Studies
 
   - ask: Name a campus building with “Hall” in its name.
-    source: https://uwo.ca/about/visit/buildings.html
+    source:
+      - https://uwo.ca/about/visit/buildings.html
+      - https://residence.uwo.ca/buildings/all
     checked: 2026-12-24
     ignore: [hall, residence]
     answers:
@@ -55,57 +57,66 @@ questions:
         - Ursuline Hall
         - Beaver Hall
         - Ausable Hall
+        - Lawson Hall
 
-  - ask: Name a business leader with a Western connection.
-    hint: Counts if they’re on Wikipedia’s list of Western people.
-    source: https://en.wikipedia.org/wiki/List_of_University_of_Western_Ontario_people
+  - ask: Name a place in London worth a day out.
+    hint: Museums, malls, parks, theatres, arenas.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
     checked: 2026-12-24
-    last_names: true
     answers:
       everyone:
-        - Kevin O'Leary
+        - Masonville Place | Masonville | Masonville Mall | CF Masonville Place
       common:
-        - Galen Weston
-        - Prem Watsa
-        - Edward Rogers | Edward Rogers III
+        - Museum London
+        - Canada Life Place | Budweiser Gardens | Bud Gardens | John Labatt Centre
+        - White Oaks Mall | White Oaks
+        - Victoria Park
+        - Boler Mountain | Boler
       some:
-        - Matthew Corrin
-        - Christine Magee
-        - George Cope
+        - Storybook Gardens
+        - Grand Theatre | The Grand
+        - Banting House
+        - Springbank Park | Springbank
+        - Labatt Park | Labatt Memorial Park
+        - Citi Plaza | Galleria London | Galleria
+        - Western Fair | Western Fair District
+        - Fanshawe Conservation Area | Fanshawe Lake
+        - Gibbons Park
+        - Harris Park
+        - London Regional Children's Museum | Children's Museum
       few:
-        - Geoff Beattie
-        - Ray Muzyka
-        - Stephen Gunn | Stephen K. Gunn
-        - Rob McEwen
-        - Dave Nichol
-        - Howard Lindzon
+        - Eldon House
+        - Palace Theatre
+        - Fanshawe Pioneer Village | Pioneer Village
+        - Museum of Ontario Archaeology
+        - McIntosh Gallery
+        - Call the Office
+        - Sifton Bog
+        - Westminster Ponds
+        - Thames Valley Parkway
       hardly:
-        - Thomas Bailey
-        - Henry Cheng
-        - Michael Copeland
-        - Moez Kassam
-        - Arkadi Kuhlmann
-        - Patrick LaForge
-        - Ray Sharma
-        - Benjamin Smith
-        - John Thompson | John M. Thompson
-        - Ray Young | Ray G. Young
-        - Lee Seng Wee
+        - Secrets of Radar Museum | Radar Museum
+        - Royal Canadian Regiment Museum | RCR Museum
+        - Canadian Medical Hall of Fame
+        - Forest City Velodrome | Velodrome
+        - Forest City Gallery
+        - Spriet Family Theatre
+        - TAP Centre for Creativity | TAP
+        - Remembrance Gardens
+        - Flame of Hope
+        - Historic London Roundhouse | Roundhouse
 
-  - ask: Name someone who has been head coach of Mustangs football.
-    source: https://en.wikipedia.org/wiki/Western_Mustangs_football
+  - ask: Name a Western course subject that starts with F.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
     checked: 2026-12-24
-    last_names: true
     answers:
       everyone:
-        - Greg Marshall
+        - French
       common:
-        - Larry Haylor
-        - Michael Faulds
+        - Film Studies | Film
+      some:
+        - Financial Modelling | Financial Modeling | Finance
+        - Foods and Nutrition | Nutrition | Food and Nutrition | Food Science
       few:
-        - John Metras | John P. Metras
-        - Frank Cosentino
-        - Darwin Semotiuk
-      hardly:
-        - Joe Breen
-        - Bill Storen
+        - Family Studies and Human Development | Family Studies

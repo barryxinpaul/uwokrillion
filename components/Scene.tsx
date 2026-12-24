@@ -2,11 +2,8 @@
 // Our own drawing. A made-up, simplified hill and tower: no crest, logo or real sign.
 import { useEffect, useRef, useState } from "react";
 import { MAX_STEPS } from "@/lib/config";
+import { along, atDoor, BENCH, BRIDGE, onTop, PATH, place, pointAt, TOWER_TOP } from "@/lib/hill";
 
-const PATH =
-  "M 96 716 C 120 690 150 664 178 640 C 236 596 470 612 462 556 C 454 502 150 540 122 474 C 98 412 400 446 412 380 C 420 336 300 340 300 270";
-const DOOR = 330; // steps that bring you to the door
-const TOP = 380;
 
 function Goose({ walking }: { walking: boolean }) {
   return (
@@ -81,34 +78,28 @@ function College({ open }: { open: boolean }) {
 
 export default function Scene({ steps, className = "" }: { steps: number; className?: string }) {
   const box = useRef<SVGSVGElement>(null);
-  const path = useRef<SVGPathElement>(null);
-  const [at, setAt] = useState({ x: 96, y: 716, left: false });
+  const goal = along(steps);
+  const [at, setAt] = useState(0); // how far along the path he is right now
   const [walking, setWalking] = useState(false);
   const [tight, setTight] = useState(false);
   const shown = useRef(0);
 
   useEffect(() => {
-    const el = path.current!;
-    const length = el.getTotalLength();
     const from = shown.current;
-    const put = (s: number) => {
-      shown.current = s;
-      const l = Math.min(1, s / DOOR) * length;
-      const p = el.getPointAtLength(l);
-      const q = el.getPointAtLength(Math.min(length, l + 4));
-      const r = el.getPointAtLength(Math.max(0, l - 4));
-      setAt({ x: p.x, y: p.y, left: q.x - r.x < -0.5 });
+    const put = (f: number) => {
+      shown.current = f;
+      setAt(f);
     };
-    if (from === steps || matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      put(steps);
+    if (from === goal || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      put(goal);
       return;
     }
     setWalking(true);
-    const ms = Math.min(2600, 500 + Math.abs(steps - from) * 14);
+    const ms = Math.min(2600, 500 + Math.abs(goal - from) * 5000);
     const start = performance.now();
     let frame = requestAnimationFrame(function tick(t) {
       const k = Math.min(1, Math.max(0, (t - start) / ms));
-      put(from + (steps - from) * (k < 0.5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2));
+      put(from + (goal - from) * (k < 0.5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2));
       if (k < 1) frame = requestAnimationFrame(tick);
       else setWalking(false);
     });
@@ -116,7 +107,7 @@ export default function Scene({ steps, className = "" }: { steps: number; classN
       cancelAnimationFrame(frame);
       setWalking(false);
     };
-  }, [steps]);
+  }, [goal]);
 
   // With a phone keyboard open there's only a strip left, so look closely at Gus.
   useEffect(() => {
@@ -125,18 +116,17 @@ export default function Scene({ steps, className = "" }: { steps: number; classN
     return () => watch.disconnect();
   }, []);
 
-  const onTop = steps >= TOP && !walking;
-  const x = onTop ? 300 : at.x;
-  const y = onTop ? 62 : at.y;
-  const size = 0.72 + 0.5 * ((y - 270) / 446);
-  const scale = onTop ? 0.62 : size;
+  const top = onTop(steps) && !walking && at === 1;
+  const here = pointAt(at);
+  const { x, y } = top ? TOWER_TOP : here;
+  const scale = top ? 0.62 : 0.72 + 0.5 * ((y - 270) / 446);
   return (
     <svg
       ref={box}
       className={`scene ${className}`}
       viewBox={tight ? `${x - 150} ${y - 92} 300 128` : "0 0 600 726"}
       role="img"
-      aria-label={`Gus the goose is ${steps} of ${MAX_STEPS} steps up the path to University College.`}
+      aria-label={`Gus the goose is ${steps} of ${MAX_STEPS} steps up the path, at ${place(steps)}.`}
     >
       <circle cx="486" cy="86" r="34" fill="#fbf8f1" />
       <path d="M-3000 300C-1500 250 -600 262 -200 250C40 240 100 262 300 262C520 262 640 226 900 244C1500 270 2400 230 3600 300V900H-3000Z" fill="#dcdccb" />
@@ -146,7 +136,7 @@ export default function Scene({ steps, className = "" }: { steps: number; classN
         <Tree x={-190} y={272} s={0.8} bare /><Tree x={-320} y={278} s={0.9} /><Tree x={-360} y={280} s={0.7} />
         <Tree x={-520} y={284} s={0.9} bare /><Tree x={-640} y={286} s={1} /><Tree x={900} y={266} s={1} />
       </g>
-      <College open={steps >= DOOR} />
+      <College open={atDoor(steps)} />
       <path d="M-3000 640C-1200 520 -400 470 -120 372C0 300 120 268 300 268C480 268 600 300 740 372C1000 470 1800 520 3600 640V900H-3000Z" fill="#c3c9ae" />
       <path d="M-3000 700C-1000 640 -300 560 0 520C200 494 420 510 620 470C900 440 1800 600 3600 660V900H-3000Z" fill="#b6bd9f" />
       {/* river */}
@@ -157,24 +147,24 @@ export default function Scene({ steps, className = "" }: { steps: number; classN
       <path d="M-3000 712C-900 690 -200 696 160 698C420 700 1200 690 3600 716V4000H-3000Z" fill="#a9b190" />
       {/* the way up */}
       <path d={PATH} fill="none" stroke="#a3ab8b" strokeWidth="27" strokeLinecap="round" />
-      <path ref={path} d={PATH} fill="none" stroke="#f3ecdc" strokeWidth="21" strokeLinecap="round" />
+      <path d={PATH} fill="none" stroke="#f3ecdc" strokeWidth="21" strokeLinecap="round" />
       {/* bridge */}
-      <g>
+      <g transform={`translate(${BRIDGE.from.x - 92} ${BRIDGE.from.y - 704})`}>
         <path d="M92 704C112 672 146 640 184 624" fill="none" stroke="#a89a83" strokeWidth="6" strokeLinecap="round" />
         <path d="M126 726C144 700 166 676 204 656" fill="none" stroke="#a89a83" strokeWidth="6" strokeLinecap="round" />
         <path d="M100 694V680M126 664V650M156 640V626M136 712V698M162 684V670M190 664V650" stroke="#8b7e69" strokeWidth="4" strokeLinecap="round" />
       </g>
       {/* bench */}
-      <g stroke="#7c5f45" strokeWidth="4" strokeLinecap="round">
+      <g transform={`translate(${BENCH.x - 72} ${BENCH.y - 452})`} stroke="#7c5f45" strokeWidth="4" strokeLinecap="round">
         <path d="M52 452H92M52 440H92M58 452V464M86 452V464" />
       </g>
-      <Tree x={40} y={600} s={1.15} /><Tree x={300} y={586} s={0.85} bare /><Tree x={540} y={624} s={1.3} />
+      <Tree x={40} y={600} s={1.15} /><Tree x={540} y={624} s={1.3} />
       <Tree x={330} y={486} s={0.7} /><Tree x={516} y={452} s={1} /><Tree x={20} y={380} s={0.85} bare />
       <Tree x={210} y={400} s={0.8} /><Tree x={480} y={336} s={0.75} /><Tree x={130} y={326} s={0.7} />
       <Tree x={-90} y={560} s={1.3} /><Tree x={-170} y={470} s={1} bare /><Tree x={-260} y={600} s={1.4} />
       <Tree x={690} y={560} s={1.2} bare /><Tree x={760} y={470} s={1} /><Tree x={-420} y={590} s={1.2} bare />
       <Tree x={-560} y={620} s={1.4} /><Tree x={860} y={600} s={1.4} />
-      <g transform={`translate(${x} ${y}) scale(${at.left && !onTop ? -scale : scale} ${scale})`}>
+      <g transform={`translate(${x} ${y}) scale(${here.left && !top ? -scale : scale} ${scale})`}>
         <Goose walking={walking} />
       </g>
     </svg>

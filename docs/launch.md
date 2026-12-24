@@ -6,7 +6,7 @@ The game runs without a database: scores come from the question writer's guesses
 
 ## Put it on Vercel
 
-1. Import the repo and deploy. No settings are needed.
+1. Import the repo and deploy. No settings are needed. Players don't see a placeholder warning on a deployed site, so do step 2 before you share it. The build log says how many walks are still placeholders.
 2. Add your questions. See "This repo is public" in [writing-questions.md](writing-questions.md).
 3. Set `firstDay` in `lib/config.ts` to launch day. That day becomes walk no. 1.
 
@@ -26,7 +26,7 @@ Clear anything you typed while testing before launch: `truncate hill_answers, hi
 
 | | Steps come from | What the player is told |
 |---|---|---|
-| Today's walk | The writer's guess, all day | "Our guess: 3 in 100 people would say this." With 30 or more answers, also "So far, 4 of 212 players did." |
+| Today's walk | The writer's guess, all day | "We guess 3 in 100 people would say it." With 30 or more answers, also "So far, 4 of 212 players did." |
 | A past walk | The guess mixed with real answers, once 30 people have answered | "About 5 in 100 say this, going by 212 players and our own guess." |
 
 The guess weighs the same as 40 players, so with a few hundred answers the players decide.
