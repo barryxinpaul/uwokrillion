@@ -7,6 +7,7 @@ questions:
     source:
       - https://en.wikipedia.org/wiki/University_of_Western_Ontario
       - https://uwo.ca/fhs/schools/index.html
+      - https://grad.uwo.ca/index.html
     checked: 2026-12-24
     ignore: [faculty, of, school, for]
     answers:
@@ -26,7 +27,8 @@ questions:
       few:
         - Faculty of Information & Media Studies | FIMS | Media | Media Studies | Information and Media | Journalism
         - Faculty of Education | Teachers College | Althouse | Teaching
-        - Don Wright Faculty of Music | Music
+        - Don Wright Faculty of Music | Music | Don Wright
+        - School of Graduate and Postdoctoral Studies | Graduate Studies | Grad Studies | Grad School
       hardly:
         - School of Health Studies | Health Studies
         - School of Physical Therapy | Physical Therapy | Physiotherapy | Physio | PT
@@ -45,7 +47,7 @@ questions:
     answers:
       everyone:
         - Tim Hortons | Tims | Timmies | Tim Horton's
-        - Starbucks | Sbux
+        - Starbucks | Sbux | Starbs
       common:
         - The Spoke
         - Subway

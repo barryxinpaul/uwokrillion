@@ -30,6 +30,13 @@ export function normalize(text: string): string {
     .replace(/\bsaint\b/g, "st");
 }
 
+/** Short forms students type. Used on the guess only, after it fails as typed. */
+const SHORT: Record<string, string> = {
+  sci: "science", hum: "humanities", ldn: "london", eng: "engineering", grad: "graduate", stangs: "mustangs",
+  bldg: "building", lib: "library", uni: "university", rez: "residence", soc: "social", med: "medical", phys: "physics",
+};
+const spellOut = (key: string) => key.split(" ").map((w) => SHORT[w] ?? w).join(" ");
+
 const squash = (s: string) => s.replace(/ /g, "");
 
 function without(key: string, ignore: Set<string>): string {
@@ -109,16 +116,40 @@ export function distance(a: string, b: string, max: number): number {
   return prev[b.length];
 }
 
-/** Short words get no typo help. That is what keeps "James" from scoring. */
+/** Short words get almost no typo help. That is what keeps "James" from scoring. */
 const allowed = (length: number) => (length >= 9 ? 2 : length >= 6 ? 1 : 0);
+
+/** Two neighbouring letters the wrong way round, and nothing else: "spoek" for "spoke". */
+function swapped(a: string, b: string): boolean {
+  if (a.length !== b.length || a === b) return false;
+  const i = [...a].findIndex((c, j) => c !== b[j]);
+  return a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2);
+}
+
+/** How far a typo is from an answer, or null if it's too far to ask about. */
+function typo(key: string, candidate: string): number | null {
+  if (key.length >= 5 && swapped(key, candidate)) return 1;
+  // A first letter you can't hear: "nights" for "knights".
+  if (key.length >= 6 && /^[kgwph]/.test(candidate) && candidate.slice(1) === key) return 1;
+  const max = Math.min(allowed(key.length), allowed(candidate.length));
+  if (!max || candidate[0] !== key[0]) return null;
+  const d = distance(key, candidate, max);
+  return d <= max ? d : null;
+}
 
 export function match(index: Index, text: string): Match {
   const full = normalize(text);
   if (!full) return { kind: "miss" };
+  const long = spellOut(full);
   const keys: [Index["exact"], string][] = [
     [index.exact, squash(full)],
     [index.loose, squash(without(full, index.ignore))],
+    [index.exact, squash(long)],
+    [index.loose, squash(without(long, index.ignore))],
   ];
+  // "27a" is route 27.
+  const branch = full.match(/(\d+) ?[a-z]$/);
+  if (branch) keys.push([index.exact, branch[1]]);
   for (const [map, key] of keys) {
     const found = map.get(key);
     if (found && map === index.loose && index.common.has(key)) return { kind: "vague" };
@@ -131,10 +162,8 @@ export function match(index: Index, text: string): Match {
   for (const [map, key] of keys) {
     if (/\d/.test(key)) continue; // years and route numbers are right or wrong
     for (const [candidate, answers] of map) {
-      const max = Math.min(allowed(key.length), allowed(candidate.length));
-      if (!max || candidate[0] !== key[0]) continue;
-      const d = distance(key, candidate, max);
-      if (d > max || d > best) continue;
+      const d = typo(key, candidate);
+      if (d === null || d > best) continue;
       if (d < best) near = new Set();
       best = d;
       for (const a of answers) near.add(a);

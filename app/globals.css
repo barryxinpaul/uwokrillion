@@ -103,6 +103,8 @@ input::placeholder { color: #6f6877; opacity: 1; }
 .panel.end { flex: 1; padding-bottom: 2rem; }
 .panel .made { font-size: 2.125rem; margin: 0.25rem 0 0.35rem; }
 .score { margin-bottom: 1rem; }
+.nudge { margin: -0.5rem 0 0.75rem; }
+.nudge .link { min-height: 0; padding: 0.4rem 0; }
 .score b { font-size: 1.25rem; }
 .bars { float: right; color: var(--accent); letter-spacing: -0.02em; }
 .recap { list-style: none; padding: 0; margin-top: 0.75rem; }

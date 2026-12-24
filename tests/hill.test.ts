@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { MAX_STEPS } from "../lib/config.ts";
-import { along, atDoor, BENCH, BRIDGE, onTop, PATH, place, PLACES, pointAt } from "../lib/hill.ts";
+import { along, atDoor, barelyMoved, BENCH, BRIDGE, onTop, PATH, place, PLACES, pointAt } from "../lib/hill.ts";
 import { shareText } from "../lib/share.ts";
 
 const at = (steps: number) => pointAt(along(steps));
@@ -30,6 +30,11 @@ test("the words match where Gus is drawn, for every score", () => {
 test("the scores the playtester saw now read right", () => {
   assert.equal(place(37), "the bridge");
   assert.equal(place(122), "the first bend");
+});
+
+test("only walks that stop at the foot of the hill get the nudge", () => {
+  assert.deepEqual([0, 99, 100, 400].map(barelyMoved), [true, true, false, false]);
+  assert.equal(place(99), "the foot of the hill");
 });
 
 test("every place can be reached, and the share text uses the same words", () => {

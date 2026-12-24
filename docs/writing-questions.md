@@ -28,7 +28,7 @@ questions:
 
 The first name on a line is what players see. After each `|` is another way to say it.
 
-You don't need to add versions with different capitals, accents, punctuation, "&" for "and", or "the" in front. Small typos in longer words are caught too, and the player is asked "Did you mean…?" before it counts. Do add nicknames and short forms, like `UCC`.
+You don't need to add versions with different capitals, accents, punctuation, "&" for "and", or "the" in front. Small typos in longer words are caught too, and the player is asked "Did you mean…?" before it counts. Do add nicknames and short forms, like `UCC`. Common shortenings like "sci", "eng", "grad" and "ldn" are understood.
 
 For questions about people, add `last_names: true`. Then "Munro" works for Alice Munro. If two people share a last name, or it's a very common one like Smith, the player is asked for more.
 
@@ -52,7 +52,7 @@ Players see this table under every result, and the game says these are guesses. 
 - Everyone has something to say, and there's something hard to find. Five answers is the minimum; ten to thirty is comfortable.
 - One page settles arguments. That page is your `source`, and players get a link to it afterwards. If it takes two pages, make `source` a list.
 - An ordinary student can name three answers without looking anything up.
-- List every right answer you can, and the short ways people say it. A right answer that gets refused is what annoys people most. "Nursing" was missing from the faculties and schools list, and it was the first thing a playtester ran into. The first refused answer on each question is free, but that only softens it.
+- List every right answer you can, and the short ways people say it. A right answer that gets refused is what annoys people most. "Nursing" was missing from the faculties and schools list, and it was the first thing a playtester ran into. Players get four tries to soften it.
 - If every answer is a number, like bus routes, the game turns words away without using a try.
 
 ## Check your work

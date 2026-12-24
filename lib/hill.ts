@@ -34,6 +34,8 @@ export const PLACES: Place[] = [
 
 export const placeAt = (steps: number) => PLACES.findLast((p) => steps >= p.from)!;
 export const place = (steps: number) => placeAt(steps).name;
+/** Didn't make it past the foot of the hill. */
+export const barelyMoved = (steps: number) => steps < PLACES[3].from;
 export const atDoor = (steps: number) => steps >= PLACES.at(-2)!.from;
 export const onTop = (steps: number) => steps >= PLACES.at(-1)!.from;
 

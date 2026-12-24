@@ -42,7 +42,7 @@ This is a small sample: one forum thread and press coverage. We did not read Red
 | Problem | Our choice |
 |---|---|
 | "James" scores | A typo only matches if it is one or two letters off a long word and starts with the same letter. Then the game asks "Did you mean…?" and nothing scores until you say yes. A test feeds it nonsense words on every question |
-| Panic | No clock. Three tries a question, and the first miss is free |
+| Panic | No clock. Four tries a question |
 | Right answers refused | Refused guesses are counted, without who typed them, so the question writer can add them |
 | Uneven prompts | The validator refuses a question with fewer than five answers |
 | Unclear rarity | Every score says it is our guess. Once there are enough players it also shows how many said the same thing |

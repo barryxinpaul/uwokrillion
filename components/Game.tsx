@@ -1,11 +1,11 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { FREE_MISSES, GAME, MAX_ANSWER_LENGTH, MAX_STEPS, STEPS_PER_STOP, STOPS, TRIES } from "@/lib/config";
+import { GAME, MAX_ANSWER_LENGTH, MAX_STEPS, STEPS_PER_STOP, STOPS, TRIES } from "@/lib/config";
 import { streak } from "@/lib/day";
 import type { Reply } from "@/lib/game";
-import { dailyDays, finished, keep, load, saveId, total, type Progress, type Stop } from "@/lib/save";
-import { place } from "@/lib/hill";
+import { dailyDays, finished, keep, load, refusedAt, refuse, saveId, total, type Progress, type Stop } from "@/lib/save";
+import { barelyMoved, place } from "@/lib/hill";
 import { LEVELS, levelOf } from "@/lib/scoring";
 import { bars, shareText } from "@/lib/share";
 import Help from "./Help";
@@ -90,7 +90,7 @@ export default function Game({ which }: { which: string | null }) {
   const [close, setClose] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   /** Why the last stop has no answer. A skip can be taken back. */
-  const [blank, setBlank] = useState<{ skipped: number } | { examples: string[] } | null>(null);
+  const [blank, setBlank] = useState<{ skipped: true } | { examples: string[] } | null>(null);
   const [help, setHelp] = useState(false);
   const [reveal, setReveal] = useState<Reveal | null>(null);
   const [shared, setShared] = useState<string | null>(null);
@@ -110,7 +110,7 @@ export default function Game({ which }: { which: string | null }) {
         const p: Progress =
           saved && w.n !== "warmup" && !(practice && finished(saved))
             ? saved
-            : { day: w.day, daily: !practice, stops: [], missed: 0 };
+            : { day: w.day, daily: !practice, stops: [] };
         setSkew(w.now - Date.now());
         setWalk(w);
         setProgress(p);
@@ -151,9 +151,9 @@ export default function Game({ which }: { which: string | null }) {
     setProgress(p);
     if (walk!.n !== "warmup") keep(saveId(walk!.n, practice), p);
   }
-  function settle(s: Stop, why: typeof blank = null) {
+  function settle(s: Stop, why: typeof blank = null, p: Partial<Progress> = {}) {
     setBlank(why);
-    save({ ...progress!, stops: [...stops, s], missed: 0 });
+    save({ ...progress!, stops: [...stops, s], ...p });
     setText("");
     setNote(null);
     setClose(null);
@@ -162,7 +162,7 @@ export default function Game({ which }: { which: string | null }) {
 
   function unskip() {
     if (!blank || !("skipped" in blank)) return;
-    save({ ...progress!, stops: stops.slice(0, -1), missed: blank.skipped });
+    save({ ...progress!, stops: stops.slice(0, -1) });
     setBlank(null);
     setView("ask");
   }
@@ -171,8 +171,15 @@ export default function Game({ which }: { which: string | null }) {
     if (busy || !guess.trim()) return;
     setBusy(true);
     setNote(null);
-    const missed = progress!.missed + 1;
-    const lastTry = missed >= TRIES + FREE_MISSES;
+    const after = refuse(progress!, stop, guess.trim());
+    if (!after) {
+      setNote(`You already tried “${guess.trim()}”. That didn’t use a try.`);
+      setBusy(false);
+      input.current?.select();
+      return;
+    }
+    const left = TRIES - refusedAt(after, stop).length; // if this one is refused
+    const lastTry = left <= 0;
     try {
       const res = await fetch("/api/answer", {
         method: "POST",
@@ -193,15 +200,10 @@ export default function Game({ which }: { which: string | null }) {
       else if (r.result === "vague") setNote("That fits more than one answer. Add a word. That didn’t use a try.");
       else if (r.result === "number") setNote("This one needs a number. That didn’t use a try.");
       else {
-        if (lastTry) settle(null, { examples: r.examples ?? [] });
+        if (lastTry) settle(null, { examples: r.examples ?? [] }, { refused: after.refused });
         else {
-          save({ ...progress!, missed });
-          const left = TRIES + FREE_MISSES - missed;
-          setNote(
-            missed <= FREE_MISSES
-              ? `“${guess.trim()}” isn’t on our list. Try another, that one was free.`
-              : `“${guess.trim()}” isn’t on our list. ${left === 1 ? "One try" : `${left} tries`} left.`,
-          );
+          save(after);
+          setNote(`“${guess.trim()}” isn’t on our list. ${left === 1 ? "One try" : `${left} tries`} left.`);
           input.current?.select();
         }
       }
@@ -297,7 +299,7 @@ export default function Game({ which }: { which: string | null }) {
                   <button className="button" disabled={busy || !text.trim()}>Go</button>
                 </form>
               )}
-              {!close && <button className="link skip" disabled={busy} onClick={() => settle(null, { skipped: progress!.missed })}>Skip for 0 steps</button>}
+              {!close && <button className="link skip" disabled={busy} onClick={() => settle(null, { skipped: true })}>Skip for 0 steps</button>}
             </>
           ) : (
             <div aria-live="polite">
@@ -333,6 +335,16 @@ export default function Game({ which }: { which: string | null }) {
             <b>{steps}</b> of {MAX_STEPS} steps
             <span className="bars" aria-hidden="true">{bars(stops.map((s) => s?.steps ?? 0))}</span>
           </p>
+          {barelyMoved(steps) && (
+            <p className="nudge">
+              {GAME.goose} has barely warmed up. {practice ? "Go again?" : "Take him out for another?"}{" "}
+              {practice ? (
+                <button className="link" onClick={() => { setReveal(null); setShared(null); start(); }}>Try this walk again</button>
+              ) : (
+                <Link className="link" href="/practice/warmup">Try the warm-up</Link>
+              )}
+            </p>
+          )}
           {practice ? (
             <Link className="button wide" href="/practice">Pick another walk</Link>
           ) : (
@@ -354,7 +366,10 @@ export default function Game({ which }: { which: string | null }) {
             {walk.prompts.map((p, i) => (
               <li key={p.ask}>
                 <p>{p.ask}</p>
-                <p className="yours"><b>{stops[i]?.name ?? "No answer"}</b><span>+{stops[i]?.steps ?? 0}</span></p>
+                <p className="yours"><b>{stops[i]?.name ?? (refusedAt(progress, i).length ? "Not on our list" : "Skipped")}</b><span>+{stops[i]?.steps ?? 0}</span></p>
+                {!stops[i] && refusedAt(progress, i).length > 0 && (
+                  <p className="fine">You tried {refusedAt(progress, i).map((g) => `“${g}”`).join(", ")}.</p>
+                )}
                 {reveal?.[i] && (
                   <p className="fine">
                     Rare ones: {reveal[i].rarest.filter((r) => r !== stops[i]?.name).slice(0, 3).join("; ")}.{" "}

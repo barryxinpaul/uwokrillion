@@ -16,7 +16,7 @@ export default function Help({ open, close }: { open: boolean; close: () => void
           Four questions a day, the same for everyone. The fewer people who’d give your answer, the more steps it’s worth, up
           to 100 each. At 400, {GAME.goose} is on top of the tower.
         </p>
-        <p>No clock. You get three tries a question, and your first miss is free.</p>
+        <p>No clock. You get four tries a question.</p>
         <h3>Who decides what’s rare?</h3>
         <p>
           For now, we guess how many people in 100 would say it. Once 30 people have answered, you’ll also see how many
