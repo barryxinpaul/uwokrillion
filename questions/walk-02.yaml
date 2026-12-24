@@ -1,0 +1,154 @@
+# Walk 2
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a place to buy food or coffee on campus.
+    source:
+      - https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+      - https://westernusc.ca/services
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      everyone:
+        - Tim Hortons | Tims | Timmies | Tim Horton's
+        - Starbucks | Sbux | Starbs
+      common:
+        - The Spoke
+        - Subway
+        - Manchu Wok | Manchu
+      some:
+        - The Wave
+        - Bento Sushi | Bento | Sushi
+        - Paramount | Paramount Fine Foods
+        - Einstein's Café | Einsteins
+        - Ivey Eatery | Ivey | Ivey Cafeteria
+        - Chatime | Bubble Tea
+        - Pizza
+        - Grocery Checkout | Grocery Store
+      few:
+        - Jugo Juice | Jugo
+        - Angry Goose | Goose
+        - Build Your Bowl | Bowls
+        - Kaiju Ramen | Kaiju | Ramen
+        - Bao Kitchen | Bao
+        - Lucy's Grab & Go | Lucy's
+        - Casa Burrito | Burritos
+        - Purples Café | Purples
+        - The Grad Club | Grad Club
+      hardly:
+        - The Cove | Cove
+        - Green Leaf Café | Green Leaf
+        - Nucleus Grab & Go | Nucleus
+        - Founders Café | Founders
+        - Café Social
+        - Chambers Café | Chambers
+        - DaVinci's Café | DaVincis | Da Vinci's
+        - Ivey Grab & Go
+        - Talbot Eatery | Noodles
+
+  - ask: Name a sport with a Western Mustangs team.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Basketball
+        - Football
+        - Ice Hockey | Hockey
+      common:
+        - Rowing | Crew
+        - Rugby
+        - Soccer
+        - Swimming | Swim
+        - Volleyball
+      some:
+        - Baseball
+        - Cross Country | XC | Running
+        - Lacrosse
+        - Tennis
+        - Track & Field | Track | Athletics
+        - Cheerleading | Cheer
+      few:
+        - Badminton
+        - Curling
+        - Field Hockey
+        - Golf
+        - Squash
+        - Ultimate | Ultimate Frisbee | Frisbee
+        - Wrestling
+      hardly:
+        - Fencing
+        - Figure Skating
+        - Ringette
+        - Softball
+        - Table Tennis | Ping Pong
+        - Water Polo
+
+  - ask: Name a campus building with a person’s name in it.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [building, library, centre, center, hall]
+    answers:
+      everyone:
+        - D.B. Weldon Library | Weldon | DB Weldon | WL
+      common:
+        - Richard Ivey Building | Business Building | Business School | Ivey | Ivey Building | Ivey School of Business | IVEY
+        - Allyn and Betty Taylor Library | Taylor | Taylor Library
+      some:
+        - Amit Chakma Engineering Building | Amit Chakma | Chakma | Chakma Building | ACEB
+        - Alexander Charles Spencer Engineering Building | Spencer Engineering | Spencer Engineering Building | SEB
+        - Arthur & Sonia Labatt Health Sciences Building | Health Sciences | Health Sci | Labatt Health Sciences Building | Health Sciences Building | HSB
+      few:
+        - Josephine Spencer Niblett Faculty of Law Building | Law | Law Building | Law School | Faculty of Law | Josephine Spencer Niblett Building
+        - Ronald D. Schmeichel Building for Entrepreneurship and Innovation | Schmeichel | Schmeichel Building | SEI
+        - John George Althouse Faculty of Education Building | Education | Teachers College | John George Althouse | Althouse | Althouse College | Faculty of Education
+        - John Labatt Visual Arts Centre | Visual Arts | Visual Arts Building | John Labatt Visual Arts Building
+        - Laurene O. Paterson Building | Western Science Centre
+        - Cronyn Observatory | Hume Cronyn Observatory | Cronyn
+        - Robarts Research Institute | Robarts
+        - Somerville House | Somerville
+        - Stevenson Hall
+        - Talbot College | Talbot | TC
+        - Thompson Engineering Building | Thompson Engineering | TEB
+        - Thompson Recreation & Athletics Centre | Thompson Arena | TRAC
+        - McIntosh Gallery | McIntosh
+      hardly:
+        - Kresge Building
+        - Mogenson Building
+        - Stiller Centre
+        - Lawson Hall
+        - Dr. Don Rix Clinical Skills Learning Building | Don Rix
+        - Claudette Mackay-Lassonde Pavilion | Claudette Mackay Lassonde
+        - Beryl Ivey Library
+        - Siebens-Drake Medical Research Institute | Siebens Drake | Harold W. Siebens Centre
+        - Mary J. Wright Child and Youth Development Clinic | Mary J. Wright
+        - Collip Medical Research Building
+
+  - ask: Name a team the London Knights play against in the OHL.
+    source: https://en.wikipedia.org/wiki/Ontario_Hockey_League
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Kitchener Rangers | Kitchener | Rangers
+        - Windsor Spitfires | Windsor | Spitfires | Spits
+      common:
+        - Oshawa Generals | Oshawa | Generals
+        - Guelph Storm | Guelph | Storm
+        - Sarnia Sting | Sarnia | Sting
+        - Barrie Colts | Barrie | Colts
+        - Ottawa 67's | Ottawa | 67s
+      some:
+        - Kingston Frontenacs | Kingston | Frontenacs | Fronts
+        - Peterborough Petes | Peterborough | Petes
+        - Erie Otters | Erie | Otters
+        - Saginaw Spirit | Saginaw | Spirit
+        - Sault Ste. Marie Greyhounds | Soo Greyhounds | Greyhounds | Sault Ste. Marie | The Soo
+        - Owen Sound Attack | Owen Sound | Attack
+      few:
+        - Niagara IceDogs | Niagara | IceDogs | Ice Dogs
+        - Sudbury Wolves | Sudbury | Wolves
+        - Brantford Bulldogs | Brantford | Bulldogs
+        - Brampton Steelheads | Brampton | Steelheads | Mississauga Steelheads
+      hardly:
+        - Flint Firebirds | Flint | Firebirds
+        - North Bay Battalion | North Bay | Battalion

@@ -1,0 +1,84 @@
+# Walk 14
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject with six letters or fewer.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - French
+        - Music
+      common:
+        - Law
+        - German
+      some:
+        - Latin
+        - Dance
+        - Greek
+      few:
+        - Arabic
+        - Korean
+        - Hebrew
+      hardly:
+        - Hindi
+        - Speech
+
+  - ask: Name a Western course subject that starts with E.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Economics | Econ
+        - English | English Literature
+      common:
+        - Earth Sciences | Earth Science | Geology
+        - Education | Teaching
+        - Electrical and Computer Engineering | Electrical Engineering | Electrical | Computer Engineering | Elec Eng
+        - Engineering Science | Engineering
+        - Environmental Science | Enviro Sci | Env Sci | Environmental Studies
+        - Epidemiology | Epi
+      some:
+        - Epidemiology and Biostatistics
+      few:
+        - East Asia Studies | East Asian Studies
+        - Engineering Leadership and Innovation
+
+  - ask: Name a Western course subject that starts with S.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Sociology | Soc
+        - Spanish
+        - Statistical Sciences | Statistics | Stats | Statistical Science
+      common:
+        - Software Engineering | Software | Soft Eng
+      some:
+        - Social Science
+        - Social Work
+        - Studio Art | Art | Visual Arts | Visual Art
+      few:
+        - Scholars Electives
+        - Social Justice and Peace Studies | Social Justice | SJPS
+        - Speech
+
+  - ask: Name a food spot in Somerville House or Nat Sci.
+    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      common:
+        - Einstein's Café | Einsteins
+      some:
+        - Casa Burrito | Burritos
+        - Kaiju Ramen | Kaiju | Ramen
+      few:
+        - Bao Kitchen | Bao
+        - Lucy's Grab & Go | Lucy's
+      hardly:
+        - Green Leaf Café | Green Leaf
+        - Nucleus Grab & Go | Nucleus

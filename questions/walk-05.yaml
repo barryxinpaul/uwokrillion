@@ -1,0 +1,122 @@
+# Walk 5
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject that starts with M.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Management and Organizational Studies | MOS | BMOS | Management
+        - Mathematics | Math
+        - Medical Sciences | Med Sci | Med Sciences | Medical Science
+        - Music
+      common:
+        - Mechanical and Materials Engineering | Mechanical Engineering | Mech Eng | Mechanical
+        - Mechatronic Systems Engineering | Mechatronics | Mechatronic | Mechatronic Engineering
+        - Media and Communication Studies | Media Studies | Media | Communications | Communication Studies | Media and Communications
+        - Medicine | Med
+        - Microbiology and Immunology | Microbiology | Immunology
+      some:
+        - Medical Biophysics | Biophysics
+      few:
+        - Medical Bioinformatics
+        - Medieval Studies
+        - Museum and Curatorial Studies
+
+  - ask: Name a campus building with “Hall” in its name.
+    source:
+      - https://uwo.ca/about/visit/buildings.html
+      - https://residence.uwo.ca/buildings/all
+    checked: 2026-12-24
+    ignore: [hall, residence]
+    answers:
+      everyone:
+        - Saugeen-Maitland Hall | Saugeen
+      common:
+        - Delaware Hall
+        - Medway Hall
+        - Ontario Hall
+        - Perth Hall
+        - Essex Hall
+      some:
+        - Elgin Hall
+        - Alumni Hall
+        - London Hall
+        - Sydenham Hall
+      few:
+        - Thames Hall
+        - Lambton Hall
+        - Bayfield Hall
+        - Clare Hall
+        - Stevenson Hall
+      hardly:
+        - Westminster Hall
+        - Ursuline Hall
+        - Beaver Hall
+        - Ausable Hall
+        - Lawson Hall
+
+  - ask: Name a place in London worth a day out.
+    hint: Museums, malls, parks, theatres, arenas.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Masonville Place | Masonville | Masonville Mall | CF Masonville Place
+      common:
+        - Museum London
+        - Canada Life Place | Budweiser Gardens | Bud Gardens | John Labatt Centre
+        - White Oaks Mall | White Oaks
+        - Victoria Park
+        - Boler Mountain | Boler
+      some:
+        - Storybook Gardens
+        - Grand Theatre | The Grand
+        - Banting House
+        - Springbank Park | Springbank
+        - Labatt Park | Labatt Memorial Park
+        - Citi Plaza | Galleria London | Galleria
+        - Western Fair | Western Fair District
+        - Fanshawe Conservation Area | Fanshawe Lake
+        - Gibbons Park
+        - Harris Park
+        - London Regional Children's Museum | Children's Museum
+      few:
+        - Eldon House
+        - Palace Theatre
+        - Fanshawe Pioneer Village | Pioneer Village
+        - Museum of Ontario Archaeology
+        - McIntosh Gallery
+        - Call the Office
+        - Sifton Bog
+        - Westminster Ponds
+        - Thames Valley Parkway
+      hardly:
+        - Secrets of Radar Museum | Radar Museum
+        - Royal Canadian Regiment Museum | RCR Museum
+        - Canadian Medical Hall of Fame
+        - Forest City Velodrome | Velodrome
+        - Forest City Gallery
+        - Spriet Family Theatre
+        - TAP Centre for Creativity | TAP
+        - Remembrance Gardens
+        - Flame of Hope
+        - Historic London Roundhouse | Roundhouse
+
+  - ask: Name a Western course subject that starts with F.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - French
+      common:
+        - Film Studies | Film
+      some:
+        - Financial Modelling | Financial Modeling | Finance
+        - Foods and Nutrition | Nutrition | Food and Nutrition | Food Science
+      few:
+        - Family Studies and Human Development | Family Studies

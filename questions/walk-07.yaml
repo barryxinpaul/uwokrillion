@@ -1,0 +1,228 @@
+# Walk 7
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name something the USC runs or offers.
+    hint: The USC is the students’ council. Shops in the UCC count.
+    source:
+      - https://westernusc.ca/services
+      - https://en.wikipedia.org/wiki/University_of_Western_Ontario
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - The Spoke
+        - Bus Pass
+      common:
+        - Health & Dental Plan | Health Plan | Dental Plan | PurpleCare
+        - Purple Store
+        - The Wave
+        - Book Store | Bookstore
+        - The Gazette | Gazette | Western Gazette | Student Newspaper
+        - Clubs
+      some:
+        - Peer Support Centre
+        - Food Support Services | Food Bank | Foodbank
+        - PrideUSC | Pride | Pride Western
+        - Pharmacy | Drug Store
+        - Radio Western | Radio | CHRW
+        - Grocery Checkout
+      few:
+        - Income Tax Clinic | Tax Clinic
+        - Western Salon | Hair Salon
+        - UCC Dental | Dentist
+        - Campus Vision
+        - EnviroUSC | Enviro USC
+        - Mustang on Demand
+      hardly:
+        - Ethnocultural Support Services
+        - Early Outreach Leadership Conference | EOLC
+        - Public Arts
+        - Free the Dot
+        - Charity
+        - Grants and Recognition
+        - USC InfoSource | InfoSource
+        - Sexual Wellness Committee
+        - Gender Equity Network
+        - Western Chiropractic | Chiropractor
+        - Lifetouch Photography | Lifetouch | Grad Photos
+
+  - ask: Name a Western course subject that starts with C.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Calculus | Calc
+        - Chemistry | Chem
+        - Computer Science | Comp Sci | CS | Compsci | Computing
+      common:
+        - Chemical and Biochemical Engineering | Chemical Engineering | Chem Eng
+        - Civil and Environmental Engineering | Civil Engineering | Civil Eng | Civil | Environmental Engineering
+      some:
+        - Chinese | Mandarin
+        - Classical Studies | Classics | Classic Studies
+      few:
+        - Canadian Studies
+        - Childhood and Youth Studies
+        - Communication Sciences and Disorders
+        - Comparative Literature and Culture
+        - Creative Arts
+
+  - ask: Name an Ontario university that isn’t Western.
+    hint: Private ones count too.
+    source: https://en.wikipedia.org/wiki/List_of_universities_in_Ontario
+    checked: 2026-12-24
+    ignore: [university, of, universite, de]
+    answers:
+      everyone:
+        - University of Toronto | U of T | UofT
+        - Queen's University | Queens
+      common:
+        - McMaster University | Mac
+        - University of Waterloo | UWaterloo
+        - Wilfrid Laurier University | Laurier | WLU
+        - York University
+      some:
+        - University of Guelph
+        - University of Ottawa | uOttawa
+        - Toronto Metropolitan University | TMU | Ryerson | Toronto Met
+        - Carleton University
+        - Brock University
+        - University of Windsor
+      few:
+        - Trent University
+        - Lakehead University
+        - Ontario Tech University | Ontario Tech | UOIT | OTU
+        - Laurentian University
+        - OCAD University | OCAD | Ontario College of Art and Design University
+      hardly:
+        - Nipissing University
+        - Algoma University
+        - Royal Military College of Canada | RMC | Royal Military College
+        - Université de Hearst
+        - Université de l'Ontario français | UOF
+        - Université de Sudbury | University of Sudbury
+        - Redeemer University
+        - Tyndale University
+        - University of Niagara Falls Canada | Niagara Falls
+        - Yorkville University
+
+  - ask: Name the short code for a campus building.
+    hint: Think of what your timetable says instead of the full name.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - UCC
+      common:
+        - UC
+        - SSC
+        - NSC
+      some:
+        - WL
+        - TC
+        - MC
+        - AHB
+        - WSRC
+        - IVEY
+      few:
+        - TEB
+        - SEB
+        - HSB
+        - FNB
+        - NCB
+        - WSSB
+        - PAB
+        - ACEB
+        - TH
+        - SH
+        - LB
+        - TL
+        - AH
+        - UH
+      hardly:
+        - STVH
+        - TRAC
+        - VAC
+        - WSC
+        - IGAB
+        - SEI
+        - CMLP
+        - EC
+        - KB
+        - CB
+        - MSB
+        - DSB
+        - CSB
+        - MB
+        - MG
+        - CHB
+        - B&GS
+        - BGG
+        - WIRB
+        - WLL
+        - RRI
+        - SSB
+        - FEB
+        - WVB
+        - COL
+        - BIO
+        - AHR
+        - AUHR
+        - BAHR
+        - BHR
+        - CHR
+        - DHR
+        - EHR
+        - ELHR
+        - LAHR
+        - LOHR
+        - MHR
+        - OHR
+        - PHR
+        - SMHR
+        - SYHR
+        - AFAR
+        - AP
+        - BIL
+        - BLWT
+        - BP
+        - BRF
+        - CC
+        - CO
+        - CYDC
+        - LIDAR
+        - LWH
+        - EO
+        - ESW
+        - FB
+        - FPC
+        - GL
+        - HSA
+        - MBL
+        - MM
+        - MOG
+        - MSA
+        - NRC
+        - PHFM
+        - PLE
+        - PP
+        - PPL
+        - SC
+        - SDRI
+        - SHCC
+        - SJB
+        - STAB
+        - UYCC
+        - WAS
+        - WCS
+        - WH
+        - WINDEEE
+        - WMH
+        - WMCC
+        - WTC
+        - NESS
+        - SESS
+        - WESS
+        - EESS

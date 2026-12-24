@@ -1,0 +1,108 @@
+# Walk 9
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject that ends in “Studies”.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    ignore: [studies]
+    answers:
+      everyone:
+        - Management and Organizational Studies | MOS | BMOS | Management
+      common:
+        - Film Studies | Film
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Indigenous Studies | First Nations Studies
+        - Media and Communication Studies | Media Studies | Media | Communications | Communication Studies | Media and Communications
+      some:
+        - American Studies
+        - Classical Studies | Classics | Classic Studies
+        - Disability Studies
+        - Religious Studies | Religion
+        - Theatre Studies | Theater Studies | Theatre | Drama
+      few:
+        - Black Studies
+        - Canadian Studies
+        - Childhood and Youth Studies
+        - East Asia Studies | East Asian Studies
+        - Human Rights Studies | Human Rights
+        - Interdisciplinary Studies
+        - Islamic Studies
+        - Italian Studies
+        - Jewish Studies
+        - Leadership Studies
+        - Medieval Studies
+        - Museum and Curatorial Studies
+        - Social Justice and Peace Studies | Social Justice | SJPS
+        - Theological Studies
+
+  - ask: Name a campus food or coffee spot outside the UCC.
+    source: https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      common:
+        - Einstein's Café | Einsteins
+        - Ivey Eatery | Ivey | Ivey Cafeteria
+      some:
+        - Chatime | Bubble Tea
+        - Purples Café | Purples
+        - Casa Burrito | Burritos
+      few:
+        - Kaiju Ramen | Kaiju | Ramen
+        - Bao Kitchen | Bao
+        - Jugo Juice | Jugo
+        - The Grad Club | Grad Club
+        - Lucy's Grab & Go | Lucy's
+      hardly:
+        - Green Leaf Café | Green Leaf
+        - Nucleus Grab & Go | Nucleus
+        - Founders Café | Founders
+        - Café Social
+        - Chambers Café | Chambers
+        - DaVinci's Café | DaVincis | Da Vinci's
+        - Ivey Grab & Go
+        - Talbot Eatery | Noodles
+
+  - ask: Name a campus building that starts with A.
+    hint: What people call it counts.
+    source: https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [building, hall, library]
+    answers:
+      everyone:
+        - Alumni Hall
+      common:
+        - Amit Chakma Engineering Building | Amit Chakma | Chakma | Chakma Building | ACEB
+        - Alumni House
+      some:
+        - Arts & Humanities Building | AHB | Arts Building
+        - Allyn and Betty Taylor Library | Taylor | Taylor Library
+      few:
+        - Althouse | Althouse College | John George Althouse Faculty of Education Building
+        - Alumni Stadium | Western Alumni Stadium
+      hardly:
+        - Ausable Hall
+        - Academic Pavilion
+        - Advanced Facility For Avian Research | AFAR | Avian Research
+        - Arthur & Sonia Labatt Health Sciences Building | Health Sciences | Health Sci | Labatt Health Sciences Building | Health Sciences Building | HSB
+        - Alexander Charles Spencer Engineering Building | Spencer Engineering | Spencer Engineering Building | SEB
+
+  - ask: Name something you can study in Health Sciences.
+    source: https://uwo.ca/fhs/schools/index.html
+    checked: 2026-12-24
+    ignore: [school, of]
+    answers:
+      everyone:
+        - Kinesiology | Kin | Kines
+      common:
+        - Nursing
+        - Health Studies | Health Sciences | Health Science
+      some:
+        - Physical Therapy | Physiotherapy | Physio | PT
+      few:
+        - Occupational Therapy | OT
+        - Food and Nutritional Sciences | Nutrition | Foods and Nutrition | Food and Nutrition | Nutritional Science | Dietetics
+      hardly:
+        - Communication Sciences and Disorders | Audiology | Speech-Language Pathology | Speech Pathology | Speech Therapy

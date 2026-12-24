@@ -1,0 +1,268 @@
+# Walk 1
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western residence.
+    source: https://residence.uwo.ca/buildings/all
+    checked: 2026-12-24
+    ignore: [hall, residence]
+    answers:
+      everyone:
+        - Saugeen-Maitland Hall | Saugeen | Saugeen Maitland | Maitland
+      common:
+        - Medway-Sydenham Hall | Medway | Sydenham | Med-Syd | MedSyd | Syd
+        - Delaware Hall | Del
+        - Ontario Hall
+        - Perth Hall
+        - Essex Hall
+      some:
+        - Elgin Hall
+        - London Hall
+      few:
+        - Bayfield Hall
+        - Clare Hall
+        - Lambton Hall
+      hardly:
+        - Alumni House
+        - University Drive Residence | UDR
+
+  - ask: Name a subject you can take a course in at Western.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Biology | Bio
+        - Chemistry | Chem
+        - Computer Science | Comp Sci | CS | Compsci | Computing
+        - Economics | Econ
+        - Mathematics | Math
+        - Psychology | Psych
+      common:
+        - Actuarial Science | Act Sci | Actuarial
+        - Business Administration | Business | HBA | Commerce | Business Admin
+        - Calculus | Calc
+        - English | English Literature
+        - French
+        - Health Sciences | Health Sci | Health | Health Science | Health Studies
+        - History
+        - Kinesiology | Kin | Kines
+        - Management and Organizational Studies | MOS | BMOS | Management
+        - Medical Sciences | Med Sci | Med Sciences | Medical Science
+        - Music
+        - Philosophy | Phil
+        - Physics
+        - Political Science | Poli Sci | Politics | Poli
+        - Sociology | Soc
+        - Spanish
+        - Statistical Sciences | Statistics | Stats | Statistical Science
+      some:
+        - Anatomy and Cell Biology | Anatomy
+        - Anthropology | Anthro
+        - Applied Mathematics | Applied Math
+        - Art History
+        - Astronomy | Astro
+        - Biochemistry | Biochem
+        - Chemical and Biochemical Engineering | Chemical Engineering | Chem Eng
+        - Civil and Environmental Engineering | Civil Engineering | Civil Eng | Civil | Environmental Engineering
+        - Data Science
+        - Earth Sciences | Earth Science | Geology
+        - Education | Teaching
+        - Electrical and Computer Engineering | Electrical Engineering | Electrical | Computer Engineering | Elec Eng
+        - Engineering Science | Engineering
+        - Environmental Science | Enviro Sci | Env Sci | Environmental Studies
+        - Epidemiology | Epi
+        - Film Studies | Film
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Geography and Environment | Geography | Geo
+        - German
+        - Indigenous Studies | First Nations Studies
+        - International Relations | IR
+        - Italian
+        - Japanese
+        - Law
+        - Linguistics
+        - Mechanical and Materials Engineering | Mechanical Engineering | Mech Eng | Mechanical
+        - Mechatronic Systems Engineering | Mechatronics | Mechatronic | Mechatronic Engineering
+        - Media and Communication Studies | Media Studies | Media | Communications | Communication Studies | Media and Communications
+        - Medicine | Med
+        - Microbiology and Immunology | Microbiology | Immunology
+        - Neuroscience | Neuro | Neurosci
+        - Nursing | Nurse
+        - Pharmacology | Pharm
+        - Physiology
+        - Software Engineering | Software | Soft Eng
+        - Writing
+      few:
+        - American Sign Language | ASL | Sign Language
+        - American Studies
+        - Arabic
+        - Artificial Intelligence Systems Engineering
+        - Arts and Humanities
+        - Biomedical Engineering
+        - Biostatistics
+        - Chinese | Mandarin
+        - Classical Studies | Classics | Classic Studies
+        - Dance
+        - Dentistry
+        - Disability Studies
+        - Epidemiology and Biostatistics
+        - Financial Modelling | Financial Modeling | Finance
+        - Foods and Nutrition | Nutrition | Food and Nutrition | Food Science
+        - Greek | Ancient Greek
+        - History of Science
+        - Integrated Science | WISc | Western Integrated Science
+        - Korean
+        - Latin
+        - Medical Biophysics | Biophysics
+        - Pathology
+        - Physiology and Pharmacology
+        - Public Health
+        - Religious Studies | Religion
+        - Social Science
+        - Social Work
+        - Studio Art | Art | Visual Arts | Visual Art
+        - Theatre Studies | Theater Studies | Theatre | Drama
+      hardly:
+        - Analytics and Decision Sciences
+        - Animal Ethics and Sustainability Leadership | Animal Ethics
+        - Black Studies
+        - Canadian Studies
+        - Childhood and Youth Studies
+        - Communication Sciences and Disorders
+        - Comparative Literature and Culture
+        - Creative Arts
+        - Digital Communication | Digital Communications
+        - Digital Humanities
+        - East Asia Studies | East Asian Studies
+        - Engineering Leadership and Innovation
+        - Family Studies and Human Development | Family Studies
+        - Global Great Books
+        - Global Social Innovation
+        - Governance, Leadership and Ethics
+        - Hebrew
+        - Hindi
+        - Human Ecology
+        - Human Rights Studies | Human Rights
+        - Humanities
+        - Integrated Engineering
+        - Intercultural Communications | Intercultural Communication
+        - Interdisciplinary Studies
+        - Islamic Studies
+        - Italian Studies
+        - Jewish Studies
+        - Leadership Studies
+        - Medical Bioinformatics
+        - Medieval Studies
+        - Museum and Curatorial Studies
+        - Numerical and Mathematical Methods
+        - One Health
+        - Persian | Farsi
+        - Politics, Philosophy, and Economics | PPE
+        - Portuguese
+        - Rehabilitation Sciences | Rehab Sciences
+        - Russian
+        - Scholars Electives
+        - Social Justice and Peace Studies | Social Justice | SJPS
+        - Speech
+        - Thanatology
+        - The New Liberal Arts
+        - Theological Studies
+        - Transitional Justice
+        - World Literatures and Cultures
+
+  - ask: Name a London neighbourhood, or a community next door.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Masonville
+      common:
+        - Downtown London | Downtown
+        - Old East Village | Old East | OEV
+        - Byron
+        - Hyde Park
+      some:
+        - Wortley Village | Wortley | Old South
+        - White Oaks | White Oak
+        - Broughdale
+        - Westmount
+        - Oakridge | Oakridge Acres | Oakridge Park
+        - Old North
+      few:
+        - Lambeth
+        - Sherwood Forest
+        - Stoneybrook
+        - SoHo
+        - Woodfield
+        - Blackfriars
+        - Fox Hollow
+        - Pond Mills
+        - East London
+        - University Heights
+        - Medway Heights | Medway Valley | Medway
+        - Midtown
+        - Hamilton Road
+        - London South | South London
+        - London West | West London
+        - Arva
+        - Dorchester
+        - Komoka
+      hardly:
+        - White Hills | Whitehills
+        - Uplands
+        - Northdale
+        - Huron Heights
+        - Orchard Park
+        - Southcrest Estates | Southcrest
+        - Berkshire Village
+        - Kensal Park
+        - Cleardale
+        - Manor Park
+        - Glendale
+        - Southdale
+        - Lockwood Park
+        - Oxford Park
+        - Glen Cairn | Glen Cairn Woods
+        - Wilton Grove
+        - Summerside
+        - Glanworth
+        - Petersville
+        - Kensington
+        - Carling
+        - Piccadilly | Piccadilly/Adelaide
+        - KeVa
+        - Chelsea Green
+        - Fairmont
+        - River Run
+        - Pottersburg
+        - Nelson Park
+        - Trafalgar Heights
+        - Nilestown
+
+  - ask: Name a park, garden or natural area in London.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
+    checked: 2026-12-24
+    ignore: [park]
+    answers:
+      everyone:
+        - Victoria Park
+      common:
+        - Gibbons Park
+        - Springbank Park
+        - Harris Park
+      some:
+        - Storybook Gardens
+        - Fanshawe Conservation Area | Fanshawe Lake | Fanshawe | Fanshawe Park
+        - Thames Valley Parkway | TVP
+        - Medway Valley Heritage Forest | Medway Valley | Medway Creek
+      few:
+        - Westminster Ponds
+        - Sifton Bog
+        - White Oaks Park
+        - Labatt Park | Labatt Memorial Park
+      hardly:
+        - Remembrance Gardens
+        - Fanshawe Pioneer Village | Pioneer Village
+        - Lawson Site

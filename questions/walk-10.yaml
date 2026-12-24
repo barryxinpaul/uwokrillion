@@ -1,0 +1,121 @@
+# Walk 10
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western library, open now or long gone.
+    source:
+      - https://en.wikipedia.org/wiki/Western_Libraries
+      - https://uwo.ca/about/visit/buildings.html
+    checked: 2026-12-24
+    ignore: [library]
+    answers:
+      everyone:
+        - D.B. Weldon Library | Weldon | DB Weldon
+      common:
+        - Allyn and Betty Taylor Library | Taylor
+      some:
+        - 'C.B. "Bud" Johnston Library | Johnston Library | Bud Johnston | Ivey Library | Business Library'
+        - John and Dotsa Bitove Family Law Library | Law Library | Bitove
+      few:
+        - Music Library
+        - Education Resource Centre | Education Library
+      hardly:
+        - Archives and Research Collections Centre | ARCC | Archives
+        - Lawson Memorial Library | Lawson
+        - Engineering Library
+        - Natural Sciences Library
+        - Sciences Library
+        - Beryl Ivey Library | Brescia Library
+
+  - ask: Name something you can study in the Faculty of Science.
+    source:
+      - https://www.uwo.ca/sci/undergraduate/future_students/academic_programs/index.html
+      - https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Biology | Bio
+        - Computer Science | Comp Sci | CS | Compsci | Computing
+        - Chemistry | Chem
+        - Mathematics | Math
+      common:
+        - Physics
+        - Statistical Sciences | Statistics | Stats | Statistical Science
+        - Actuarial Science | Act Sci | Actuarial
+        - Medical Sciences | Med Sci | Med Sciences | Medical Science
+        - Calculus | Calc
+      some:
+        - Earth Sciences | Earth Science | Geology
+        - Environmental Science | Enviro Sci | Env Sci | Environmental Studies
+        - Data Science
+        - Applied Mathematics | Applied Math
+        - Astronomy | Astro
+        - Biochemistry | Biochem
+        - Neuroscience | Neuro | Neurosci
+        - Microbiology and Immunology | Microbiology | Immunology
+        - Physiology
+        - Pharmacology | Pharm
+      few:
+        - Integrated Science | WISc | Western Integrated Science
+        - Financial Modelling | Financial Modeling | Finance
+        - Medical Biophysics | Biophysics
+        - Pathology
+      hardly:
+        - Medical Bioinformatics
+
+  - ask: Name a Western course subject that starts with P.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Philosophy | Phil
+        - Physics
+        - Political Science | Poli Sci | Politics | Poli
+        - Psychology | Psych
+      common:
+        - Pharmacology | Pharm
+        - Physiology
+      some:
+        - Pathology
+        - Physiology and Pharmacology
+        - Public Health
+      few:
+        - Persian | Farsi
+        - Politics, Philosophy, and Economics | PPE
+        - Portuguese
+
+  - ask: Name a sport with a Western Mustangs men’s team.
+    source: https://en.wikipedia.org/wiki/Western_Mustangs
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Basketball
+        - Football
+        - Ice Hockey | Hockey
+      common:
+        - Rowing | Crew
+        - Rugby
+        - Soccer
+        - Swimming | Swim
+        - Volleyball
+      some:
+        - Baseball
+        - Cross Country | XC | Running
+        - Lacrosse
+        - Tennis
+        - Track & Field | Track | Athletics
+        - Cheerleading | Cheer
+      few:
+        - Badminton
+        - Curling
+        - Golf
+        - Squash
+        - Ultimate | Ultimate Frisbee | Frisbee
+        - Wrestling
+      hardly:
+        - Fencing
+        - Figure Skating
+        - Table Tennis | Ping Pong
+        - Water Polo

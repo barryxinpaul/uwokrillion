@@ -1,0 +1,121 @@
+# Walk 4
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name one of Western’s faculties or schools.
+    source:
+      - https://en.wikipedia.org/wiki/University_of_Western_Ontario
+      - https://uwo.ca/fhs/schools/index.html
+      - https://grad.uwo.ca/index.html
+    checked: 2026-12-24
+    ignore: [faculty, of, school, for]
+    answers:
+      everyone:
+        - Ivey Business School | Ivey | Ivey School of Business | Business | HBA
+        - Faculty of Engineering | Western Engineering | Eng
+      common:
+        - Faculty of Science
+        - Faculty of Social Science | Social Sciences | Soc Sci | SocSci
+        - Faculty of Health Sciences | Health Science | Health Sci
+        - Schulich School of Medicine & Dentistry | Schulich | Medicine | Dentistry | Med School | Medical School | Medical | Med | Dental School | Dental
+      some:
+        - Faculty of Law | Western Law
+        - Faculty of Arts & Humanities | Arts | Humanities
+        - School of Nursing | Nursing | Arthur Labatt Family School of Nursing
+        - School of Kinesiology | Kinesiology | Kin
+      few:
+        - Faculty of Information & Media Studies | FIMS | Media | Media Studies | Information and Media | Journalism
+        - Faculty of Education | Teachers College | Althouse | Teaching
+        - Don Wright Faculty of Music | Music | Don Wright
+        - School of Graduate and Postdoctoral Studies | Graduate Studies | Grad Studies | Grad School
+      hardly:
+        - School of Health Studies | Health Studies
+        - School of Physical Therapy | Physical Therapy | Physiotherapy | Physio | PT
+        - School of Occupational Therapy | Occupational Therapy | OT
+        - School of Communication Sciences and Disorders | Communication Sciences and Disorders | Audiology | Speech Pathology
+        - School of Food and Nutritional Sciences | Food and Nutritional Sciences | Food and Nutrition | Nutrition | Foods and Nutrition
+        - School of Mathematical and Statistical Sciences | Mathematical and Statistical Sciences | Math
+        - SASAH | School for Advanced Studies in the Arts & Humanities | School of Advanced Studies in Arts & Humanities
+
+  - ask: Name a place to buy food or drink in the UCC.
+    source:
+      - https://www.uwo.ca/se/thrive/blog/2026/campus-eats-your-guide-to-delicious-food-spots-at-western.html
+      - https://westernusc.ca/services
+    checked: 2026-12-24
+    ignore: [cafe]
+    answers:
+      everyone:
+        - Tim Hortons | Tims | Timmies | Tim Horton's
+        - Starbucks | Sbux | Starbs
+      common:
+        - The Spoke
+        - Subway
+        - Manchu Wok | Manchu
+      some:
+        - The Wave
+        - Bento Sushi | Bento | Sushi
+        - Paramount | Paramount Fine Foods
+        - Pizza
+        - Grocery Checkout | Grocery Store
+      few:
+        - Jugo Juice | Jugo
+        - Angry Goose | Goose
+      hardly:
+        - Build Your Bowl | Bowls
+        - The Cove | Cove
+
+  - ask: Name a sports team from London, Ontario, past or present.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - London Knights | Knights
+      common:
+        - Western Mustangs | Mustangs
+        - London Lightning | Lightning
+      some:
+        - London Majors | Majors
+        - Fanshawe Falcons | Falcons
+      few:
+        - FC London
+        - London Nationals | Nationals
+      hardly:
+        - London Beefeaters | Beefeaters
+        - London Tigers | Tigers
+        - London Werewolves | Werewolves
+        - London Monarchs | Monarchs
+        - London Tecumsehs | Tecumsehs
+        - London Lasers | Lasers
+        - London Blue Devils | Blue Devils
+        - London St. George's RFC | St. George's
+        - London City Soccer Club | London City
+        - Forest City London
+
+  - ask: Name a London Transit route that leaves from campus.
+    hint: Numbers only.
+    source:
+      - https://www.londontransit.ca/plan-a-trip/fanshawe-western-students
+      - https://en.wikipedia.org/wiki/London_Transit
+    checked: 2026-12-24
+    ignore: [route, bus]
+    answers:
+      everyone:
+        - '2 | 2A | 2B'
+        - '6'
+      common:
+        - '102'
+        - '106'
+        - '13'
+      some:
+        - '9'
+        - '34'
+        - '27'
+      few:
+        - '90'
+        - '93'
+        - '94'
+        - '31'
+        - '33'
+      hardly:
+        - '127'

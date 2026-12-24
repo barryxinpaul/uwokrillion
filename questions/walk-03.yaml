@@ -1,0 +1,186 @@
+# Walk 3
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a building on campus.
+    hint: Names and short codes both work.
+    source:
+      - https://uwo.ca/about/visit/buildings.html
+      - https://residence.uwo.ca/buildings/all
+    checked: 2026-12-24
+    ignore: [building, library, centre, center, hall, residence]
+    answers:
+      everyone:
+        - University Community Centre | UCC | University Community Center
+        - D.B. Weldon Library | Weldon | DB Weldon | WL
+        - University College | UC | UC Hill | Middlesex Memorial Tower | UC Tower
+      common:
+        - Richard Ivey Building | Business Building | Business School | Ivey | Ivey Building | Ivey School of Business | IVEY
+        - Social Science Centre | Soc Sci | SocSci | Social Sciences Centre | Social Science Center | SSC
+        - Natural Sciences Centre | Nat Sci | NatSci | Natural Science Centre | Natural Sciences Center | NSC
+        - Western Student Recreation Centre | Gym | Student Recreation Centre | Recreation Centre | The Rec | Rec Centre | Student Rec Centre | Student Rec | Western Rec | WSRC
+        - Allyn and Betty Taylor Library | Taylor | Taylor Library
+      some:
+        - Middlesex College | Middlesex | MC
+        - Talbot College | Talbot | TC
+        - Thames Hall
+        - Alumni Hall
+        - Arts & Humanities Building | AHB | Arts Building
+        - Physics & Astronomy Building | Physics | Physics Building | PAB
+        - Arthur & Sonia Labatt Health Sciences Building | Health Sciences | Health Sci | Labatt Health Sciences Building | Health Sciences Building | HSB
+        - Alexander Charles Spencer Engineering Building | Spencer Engineering | Spencer Engineering Building | SEB
+        - Western Student Services Building | Student Services | WSSB
+      few:
+        - FIMS & Nursing Building | FNB | FIMS | Nursing | FIMS Building
+        - North Campus Building | NCB
+        - Thompson Engineering Building | Thompson Engineering | TEB
+        - Amit Chakma Engineering Building | Amit Chakma | Chakma | Chakma Building | ACEB
+        - Somerville House | Somerville
+        - Stevenson Hall
+        - Josephine Spencer Niblett Faculty of Law Building | Law | Law Building | Law School | Faculty of Law | Josephine Spencer Niblett Building
+        - Thompson Recreation & Athletics Centre | Thompson Arena | TRAC
+        - Ronald D. Schmeichel Building for Entrepreneurship and Innovation | Schmeichel | Schmeichel Building | SEI
+        - Western Alumni Stadium | TD Stadium | Alumni Stadium
+        - Cronyn Observatory | Hume Cronyn Observatory | Cronyn
+        - Chemistry Building
+        - Medical Sciences Building | Med Sci | Med Sciences | MSB
+        - Dental Sciences Building | Dentistry Building | Dental | DSB
+        - Music Building | Music Faculty
+        - Biological & Geological Sciences Building | Biology Building | Bio Geo | BGS
+        - John George Althouse Faculty of Education Building | Education | Teachers College | John George Althouse | Althouse | Althouse College | Faculty of Education
+        - John Labatt Visual Arts Centre | Visual Arts | Visual Arts Building | John Labatt Visual Arts Building
+        - McIntosh Gallery
+        - Laurene O. Paterson Building | Western Science Centre
+        - Kresge Building
+        - Robarts Research Institute | Robarts
+        - Saugeen-Maitland Hall | Saugeen
+        - Medway-Sydenham Hall | Medway | Sydenham
+        - Delaware Hall
+        - Ontario Hall
+        - Perth Hall
+        - Elgin Hall
+        - Essex Hall
+        - London Hall
+        - Bayfield Hall
+        - Clare Hall
+        - Lambton Hall
+        - Alumni House
+      hardly:
+        - International and Graduate Affairs Building | IGAB
+        - Dr. Don Rix Clinical Skills Learning Building | Don Rix
+        - Claudette Mackay-Lassonde Pavilion | Claudette Mackay Lassonde
+        - Beryl Ivey Library
+        - Siebens-Drake Medical Research Institute | Siebens Drake | Harold W. Siebens Centre
+        - Mary J. Wright Child and Youth Development Clinic | Mary J. Wright
+        - Elborn College
+        - Westminster Hall
+        - Ursuline Hall
+        - Support Services Building
+        - Staging Building
+        - Biotron
+        - Boundary Layer Wind Tunnel
+        - Power Plant
+        - Molecular Biology Laboratory
+        - Collip Medical Research Building
+        - Wampum Learning Lodge
+        - Western Interdisciplinary Research Building | WIRB
+        - WindEEE | WindEEE Dome
+        - Windermere Manor
+        - Gibbons Lodge
+        - Elginfield Observatory
+        - Fanshawe Boathouse
+        - Photoperiod Laboratory
+        - Stiller Centre
+        - Convergence Centre
+        - West Valley Building
+        - Mogenson Building
+        - Mary Manor
+        - Biological & Geological Greenhouses
+        - Advanced Facility For Avian Research | AFAR
+        - Western Tennis Club
+        - The Collider
+        - Ausable Hall
+        - Beaver Hall
+        - St. James Building
+        - Academic Pavilion
+        - Bio-Medical Research Facility
+        - Lawson Hall
+        - Spencer Hotel and Conference Centre | Spencer Hotel | Ivey Spencer
+
+  - ask: Name a language, besides English, with its own course subject at Western.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - French
+        - Spanish
+      common:
+        - German
+        - Italian
+        - Japanese
+        - Chinese | Mandarin
+      some:
+        - Latin
+        - Korean
+      few:
+        - Greek | Ancient Greek
+        - Arabic
+        - Russian
+        - American Sign Language | ASL | Sign Language
+      hardly:
+        - Portuguese
+        - Hindi
+        - Hebrew
+        - Persian | Farsi
+
+  - ask: Name another university that plays in the OUA.
+    hint: The OUA is Ontario’s university sports league.
+    source: https://en.wikipedia.org/wiki/Ontario_University_Athletics
+    checked: 2026-12-24
+    ignore: [university, of]
+    answers:
+      everyone:
+        - University of Toronto | U of T | UofT
+        - Queen's University | Queens
+      common:
+        - McMaster University | Mac
+        - University of Waterloo | UWaterloo
+        - Wilfrid Laurier University | Laurier | WLU
+        - York University
+      some:
+        - University of Guelph
+        - University of Ottawa | uOttawa
+        - Toronto Metropolitan University | TMU | Ryerson | Toronto Met
+        - Carleton University
+        - Brock University
+        - University of Windsor
+      few:
+        - Trent University
+        - Lakehead University
+        - Ontario Tech University | Ontario Tech | UOIT | OTU
+        - Laurentian University
+      hardly:
+        - Nipissing University
+        - Algoma University
+        - Royal Military College of Canada | RMC | Royal Military College
+
+  - ask: Name a festival or yearly event in London.
+    source: https://en.wikipedia.org/wiki/London,_Ontario
+    checked: 2026-12-24
+    answers:
+      everyone:
+        - Western Fair
+      common:
+        - Sunfest
+        - Rock the Park
+        - London Ribfest | Ribfest | Rib Fest | London Rib Fest
+        - Pride London | Pride
+      few:
+        - Home County Folk Festival | Home County | Home County Music & Art Festival
+        - London Fringe | Fringe Festival | Fringe | London Fringe Theatre Festival
+        - Nuit Blanche
+      hardly:
+        - Forest City Film Festival | FCFF
+        - LOLA | London Ontario Live Arts Festival
+        - WordFest | Words Festival | Words

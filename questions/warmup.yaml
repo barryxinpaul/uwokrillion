@@ -1,0 +1,84 @@
+# The warm-up on the Practice page. Never part of a daily walk.
+# PLACEHOLDER questions, written by Claude so the game can be played. Barry replaces these.
+# How to write your own: docs/writing-questions.md
+placeholder: true
+questions:
+  - ask: Name a Western course subject that starts with D.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      common:
+        - Data Science
+      some:
+        - Dance
+        - Dentistry
+        - Disability Studies
+      few:
+        - Digital Communication | Digital Communications
+        - Digital Humanities
+
+  - ask: Name a Western course subject that starts with I.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      common:
+        - Indigenous Studies | First Nations Studies
+        - International Relations | IR
+        - Italian
+      some:
+        - Integrated Science | WISc | Western Integrated Science
+      few:
+        - Integrated Engineering
+        - Intercultural Communications | Intercultural Communication
+        - Interdisciplinary Studies
+        - Islamic Studies
+        - Italian Studies
+
+  - ask: Name a Western course subject that starts with G.
+    hint: Go by the academic calendar.
+    source: https://www.westerncalendar.uwo.ca/Courses.cfm
+    checked: 2026-12-24
+    answers:
+      common:
+        - Gender, Sexuality, and Women's Studies | GSWS | Women's Studies | Gender Studies | Women and Gender Studies
+        - Geography and Environment | Geography | Geo
+        - German
+      some:
+        - Greek | Ancient Greek
+      few:
+        - Global Great Books
+        - Global Social Innovation
+        - Governance, Leadership and Ethics
+
+  - ask: Name a university besides Western that plays in the OUA.
+    hint: The OUA is Ontario’s university sports league.
+    source: https://en.wikipedia.org/wiki/Ontario_University_Athletics
+    checked: 2026-12-24
+    ignore: [university, of]
+    answers:
+      everyone:
+        - University of Toronto | U of T | UofT
+        - Queen's University | Queens
+      common:
+        - McMaster University | Mac
+        - University of Waterloo | UWaterloo
+        - Wilfrid Laurier University | Laurier | WLU
+        - York University
+      some:
+        - University of Guelph
+        - University of Ottawa | uOttawa
+        - Toronto Metropolitan University | TMU | Ryerson | Toronto Met
+        - Carleton University
+        - Brock University
+        - University of Windsor
+      few:
+        - Trent University
+        - Lakehead University
+        - Ontario Tech University | Ontario Tech | UOIT | OTU
+        - Laurentian University
+      hardly:
+        - Nipissing University
+        - Algoma University
+        - Royal Military College of Canada | RMC | Royal Military College
